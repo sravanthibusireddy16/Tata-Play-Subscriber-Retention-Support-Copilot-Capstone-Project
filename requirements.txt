@@ -1,0 +1,7 @@
+pip freeze > requirements.txt
+
+
+
+
+
+
