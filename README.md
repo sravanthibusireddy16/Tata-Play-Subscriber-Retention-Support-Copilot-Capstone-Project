@@ -62,14 +62,12 @@
 * **Result:** **5** successful recharge rows, with the cumulative `running_total` ending at **2,490**.
 
 
-Part B
+**Part B**
 
 Tasks:
-
 Task-1
 
 Frame the problem:
-
 1. What decision does the prediction drive?	
 Whether to proactively send a targeted retention offer (discount/incentive) to a subscriber prior to April 2026 to prevent cancellation.
 2. Who acts and what do they do differently?	
