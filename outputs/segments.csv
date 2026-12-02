@@ -1,0 +1,2416 @@
+subscriber_id,segment_id,segment_name
+TP01119,2,At-Risk
+TP01122,2,At-Risk
+TP01077,2,At-Risk
+TP00183,2,At-Risk
+TP01992,2,At-Risk
+TP01847,2,At-Risk
+TP02225,2,At-Risk
+TP00453,2,At-Risk
+TP01911,2,At-Risk
+TP01529,3,Loyal Casuals
+TP00589,1,Premium
+TP00029,1,Premium
+TP00595,0,Growing Regulars
+TP00090,0,Growing Regulars
+TP01912,1,Premium
+TP02075,3,Loyal Casuals
+TP00925,1,Premium
+TP01909,0,Growing Regulars
+TP01679,2,At-Risk
+TP00425,2,At-Risk
+TP00690,1,Premium
+TP00720,0,Growing Regulars
+TP00638,2,At-Risk
+TP01369,2,At-Risk
+TP00805,1,Premium
+TP01566,3,Loyal Casuals
+TP01724,3,Loyal Casuals
+TP01114,0,Growing Regulars
+TP01848,1,Premium
+TP02308,2,At-Risk
+TP01127,0,Growing Regulars
+TP00467,2,At-Risk
+TP00683,1,Premium
+TP00496,0,Growing Regulars
+TP01943,0,Growing Regulars
+TP01061,2,At-Risk
+TP00068,0,Growing Regulars
+TP01917,2,At-Risk
+TP01039,1,Premium
+TP00153,1,Premium
+TP00508,2,At-Risk
+TP00379,0,Growing Regulars
+TP00716,1,Premium
+TP00438,2,At-Risk
+TP01206,1,Premium
+TP00842,1,Premium
+TP00014,3,Loyal Casuals
+TP00998,1,Premium
+TP01370,0,Growing Regulars
+TP01305,3,Loyal Casuals
+TP01808,2,At-Risk
+TP00646,1,Premium
+TP00736,0,Growing Regulars
+TP01528,0,Growing Regulars
+TP00066,2,At-Risk
+TP01677,3,Loyal Casuals
+TP01102,1,Premium
+TP00903,0,Growing Regulars
+TP02196,2,At-Risk
+TP01974,2,At-Risk
+TP01590,3,Loyal Casuals
+TP01703,2,At-Risk
+TP02059,0,Growing Regulars
+TP00696,1,Premium
+TP02398,0,Growing Regulars
+TP02155,0,Growing Regulars
+TP01786,3,Loyal Casuals
+TP00632,0,Growing Regulars
+TP01750,0,Growing Regulars
+TP01327,2,At-Risk
+TP02097,2,At-Risk
+TP01680,2,At-Risk
+TP00335,3,Loyal Casuals
+TP00740,3,Loyal Casuals
+TP00989,0,Growing Regulars
+TP01216,2,At-Risk
+TP01973,0,Growing Regulars
+TP00798,1,Premium
+TP01251,1,Premium
+TP02162,2,At-Risk
+TP01185,0,Growing Regulars
+TP01851,2,At-Risk
+TP00652,1,Premium
+TP01179,2,At-Risk
+TP01389,1,Premium
+TP00878,2,At-Risk
+TP01990,0,Growing Regulars
+TP02262,2,At-Risk
+TP00137,2,At-Risk
+TP01170,0,Growing Regulars
+TP01383,0,Growing Regulars
+TP01237,2,At-Risk
+TP01602,3,Loyal Casuals
+TP01696,3,Loyal Casuals
+TP01782,1,Premium
+TP01699,2,At-Risk
+TP00486,0,Growing Regulars
+TP00430,2,At-Risk
+TP01032,3,Loyal Casuals
+TP01325,2,At-Risk
+TP01332,0,Growing Regulars
+TP01755,2,At-Risk
+TP02253,0,Growing Regulars
+TP01187,2,At-Risk
+TP01595,3,Loyal Casuals
+TP00369,2,At-Risk
+TP00233,2,At-Risk
+TP02212,3,Loyal Casuals
+TP01880,0,Growing Regulars
+TP00075,1,Premium
+TP02287,2,At-Risk
+TP00165,1,Premium
+TP01949,1,Premium
+TP00612,1,Premium
+TP01845,2,At-Risk
+TP01257,3,Loyal Casuals
+TP00163,1,Premium
+TP00287,3,Loyal Casuals
+TP01488,0,Growing Regulars
+TP00570,1,Premium
+TP01244,3,Loyal Casuals
+TP01875,3,Loyal Casuals
+TP00389,3,Loyal Casuals
+TP00943,0,Growing Regulars
+TP00360,3,Loyal Casuals
+TP00859,1,Premium
+TP02191,0,Growing Regulars
+TP00941,2,At-Risk
+TP01659,0,Growing Regulars
+TP01006,3,Loyal Casuals
+TP01218,3,Loyal Casuals
+TP00372,2,At-Risk
+TP02028,3,Loyal Casuals
+TP01091,0,Growing Regulars
+TP00581,1,Premium
+TP01355,1,Premium
+TP01419,3,Loyal Casuals
+TP02332,2,At-Risk
+TP01412,0,Growing Regulars
+TP00007,3,Loyal Casuals
+TP00586,2,At-Risk
+TP00814,2,At-Risk
+TP01199,1,Premium
+TP01353,1,Premium
+TP01512,2,At-Risk
+TP01837,3,Loyal Casuals
+TP02319,3,Loyal Casuals
+TP02285,3,Loyal Casuals
+TP00848,3,Loyal Casuals
+TP01515,1,Premium
+TP01530,0,Growing Regulars
+TP01843,2,At-Risk
+TP02035,2,At-Risk
+TP01445,2,At-Risk
+TP01736,2,At-Risk
+TP02298,2,At-Risk
+TP00340,0,Growing Regulars
+TP02004,3,Loyal Casuals
+TP00702,2,At-Risk
+TP02160,1,Premium
+TP00588,3,Loyal Casuals
+TP00100,2,At-Risk
+TP02304,0,Growing Regulars
+TP01266,0,Growing Regulars
+TP00012,2,At-Risk
+TP01520,0,Growing Regulars
+TP00731,2,At-Risk
+TP02348,0,Growing Regulars
+TP02003,2,At-Risk
+TP01550,2,At-Risk
+TP01922,0,Growing Regulars
+TP01334,0,Growing Regulars
+TP00691,2,At-Risk
+TP00791,1,Premium
+TP01767,0,Growing Regulars
+TP01052,3,Loyal Casuals
+TP02357,1,Premium
+TP01002,0,Growing Regulars
+TP01063,1,Premium
+TP00659,2,At-Risk
+TP01019,2,At-Risk
+TP01300,3,Loyal Casuals
+TP01001,3,Loyal Casuals
+TP02062,0,Growing Regulars
+TP01469,3,Loyal Casuals
+TP00626,0,Growing Regulars
+TP01897,3,Loyal Casuals
+TP02054,0,Growing Regulars
+TP00039,3,Loyal Casuals
+TP00709,3,Loyal Casuals
+TP01918,0,Growing Regulars
+TP00661,1,Premium
+TP02173,0,Growing Regulars
+TP01635,3,Loyal Casuals
+TP00916,1,Premium
+TP01961,3,Loyal Casuals
+TP02290,0,Growing Regulars
+TP00833,1,Premium
+TP00846,0,Growing Regulars
+TP01930,0,Growing Regulars
+TP01931,1,Premium
+TP01248,1,Premium
+TP01065,2,At-Risk
+TP01498,3,Loyal Casuals
+TP02033,3,Loyal Casuals
+TP00939,3,Loyal Casuals
+TP02183,2,At-Risk
+TP00134,0,Growing Regulars
+TP00501,0,Growing Regulars
+TP00993,1,Premium
+TP00751,2,At-Risk
+TP01261,2,At-Risk
+TP01953,2,At-Risk
+TP02391,1,Premium
+TP01762,3,Loyal Casuals
+TP01857,2,At-Risk
+TP01567,0,Growing Regulars
+TP00836,0,Growing Regulars
+TP02148,1,Premium
+TP02022,1,Premium
+TP00726,3,Loyal Casuals
+TP01756,3,Loyal Casuals
+TP00747,3,Loyal Casuals
+TP02202,0,Growing Regulars
+TP02350,3,Loyal Casuals
+TP01955,0,Growing Regulars
+TP00929,0,Growing Regulars
+TP00180,1,Premium
+TP00257,2,At-Risk
+TP01075,1,Premium
+TP02061,2,At-Risk
+TP00073,2,At-Risk
+TP00031,0,Growing Regulars
+TP01211,1,Premium
+TP01821,0,Growing Regulars
+TP02095,0,Growing Regulars
+TP00647,2,At-Risk
+TP00592,1,Premium
+TP02382,3,Loyal Casuals
+TP01175,0,Growing Regulars
+TP02133,0,Growing Regulars
+TP00882,2,At-Risk
+TP00502,1,Premium
+TP02286,0,Growing Regulars
+TP00553,1,Premium
+TP02000,0,Growing Regulars
+TP00393,2,At-Risk
+TP00122,1,Premium
+TP00598,3,Loyal Casuals
+TP00557,3,Loyal Casuals
+TP00977,0,Growing Regulars
+TP02213,2,At-Risk
+TP01540,0,Growing Regulars
+TP01462,0,Growing Regulars
+TP00810,3,Loyal Casuals
+TP01100,0,Growing Regulars
+TP02321,0,Growing Regulars
+TP01129,0,Growing Regulars
+TP00629,2,At-Risk
+TP01860,3,Loyal Casuals
+TP00305,1,Premium
+TP01316,0,Growing Regulars
+TP01899,1,Premium
+TP02282,2,At-Risk
+TP01390,2,At-Risk
+TP01854,0,Growing Regulars
+TP01988,3,Loyal Casuals
+TP01080,1,Premium
+TP01294,3,Loyal Casuals
+TP02283,3,Loyal Casuals
+TP01531,1,Premium
+TP02239,3,Loyal Casuals
+TP00568,3,Loyal Casuals
+TP01527,1,Premium
+TP01234,3,Loyal Casuals
+TP01866,1,Premium
+TP02275,1,Premium
+TP01405,3,Loyal Casuals
+TP02364,3,Loyal Casuals
+TP00623,3,Loyal Casuals
+TP01173,1,Premium
+TP01951,2,At-Risk
+TP01275,0,Growing Regulars
+TP01011,3,Loyal Casuals
+TP01377,2,At-Risk
+TP00022,2,At-Risk
+TP01088,2,At-Risk
+TP01003,3,Loyal Casuals
+TP01923,0,Growing Regulars
+TP01850,3,Loyal Casuals
+TP00124,2,At-Risk
+TP02037,1,Premium
+TP00918,0,Growing Regulars
+TP00955,2,At-Risk
+TP00648,3,Loyal Casuals
+TP02084,2,At-Risk
+TP00656,2,At-Risk
+TP02039,0,Growing Regulars
+TP00015,0,Growing Regulars
+TP00642,1,Premium
+TP01924,3,Loyal Casuals
+TP00067,1,Premium
+TP00542,2,At-Risk
+TP00242,0,Growing Regulars
+TP01105,0,Growing Regulars
+TP02381,1,Premium
+TP01496,1,Premium
+TP00619,3,Loyal Casuals
+TP01347,2,At-Risk
+TP00524,0,Growing Regulars
+TP01238,1,Premium
+TP02267,2,At-Risk
+TP01033,0,Growing Regulars
+TP01624,2,At-Risk
+TP01627,0,Growing Regulars
+TP00131,3,Loyal Casuals
+TP02251,2,At-Risk
+TP00674,0,Growing Regulars
+TP00969,0,Growing Regulars
+TP02322,1,Premium
+TP00831,2,At-Risk
+TP01859,2,At-Risk
+TP00299,2,At-Risk
+TP00756,3,Loyal Casuals
+TP00133,1,Premium
+TP00744,2,At-Risk
+TP00106,1,Premium
+TP00745,2,At-Risk
+TP00213,2,At-Risk
+TP01957,3,Loyal Casuals
+TP02220,3,Loyal Casuals
+TP01015,1,Premium
+TP01759,3,Loyal Casuals
+TP00605,2,At-Risk
+TP01956,2,At-Risk
+TP01631,2,At-Risk
+TP01720,3,Loyal Casuals
+TP01164,1,Premium
+TP01914,1,Premium
+TP01350,0,Growing Regulars
+TP00667,2,At-Risk
+TP01760,3,Loyal Casuals
+TP02016,1,Premium
+TP02314,0,Growing Regulars
+TP02367,0,Growing Regulars
+TP00166,1,Premium
+TP01537,3,Loyal Casuals
+TP00128,0,Growing Regulars
+TP01292,1,Premium
+TP01639,1,Premium
+TP02052,1,Premium
+TP01587,1,Premium
+TP02342,0,Growing Regulars
+TP01812,1,Premium
+TP02360,2,At-Risk
+TP02300,3,Loyal Casuals
+TP00600,2,At-Risk
+TP01656,1,Premium
+TP01485,2,At-Risk
+TP01553,2,At-Risk
+TP01728,3,Loyal Casuals
+TP02218,0,Growing Regulars
+TP00742,0,Growing Regulars
+TP00210,2,At-Risk
+TP02081,0,Growing Regulars
+TP00934,2,At-Risk
+TP00499,2,At-Risk
+TP01115,2,At-Risk
+TP01643,2,At-Risk
+TP01144,2,At-Risk
+TP01619,0,Growing Regulars
+TP02193,2,At-Risk
+TP00275,0,Growing Regulars
+TP00452,2,At-Risk
+TP00405,2,At-Risk
+TP01695,2,At-Risk
+TP00289,3,Loyal Casuals
+TP01708,0,Growing Regulars
+TP00494,0,Growing Regulars
+TP01293,3,Loyal Casuals
+TP00410,0,Growing Regulars
+TP00837,2,At-Risk
+TP01569,2,At-Risk
+TP02171,3,Loyal Casuals
+TP00186,2,At-Risk
+TP00176,2,At-Risk
+TP02002,3,Loyal Casuals
+TP02230,3,Loyal Casuals
+TP01388,2,At-Risk
+TP00071,2,At-Risk
+TP01224,2,At-Risk
+TP00332,2,At-Risk
+TP01707,2,At-Risk
+TP01823,1,Premium
+TP00143,1,Premium
+TP01137,3,Loyal Casuals
+TP00585,2,At-Risk
+TP00688,1,Premium
+TP01155,0,Growing Regulars
+TP02264,1,Premium
+TP00338,0,Growing Regulars
+TP02289,2,At-Risk
+TP01447,3,Loyal Casuals
+TP01153,0,Growing Regulars
+TP02143,0,Growing Regulars
+TP01304,0,Growing Regulars
+TP00526,3,Loyal Casuals
+TP01710,2,At-Risk
+TP00826,3,Loyal Casuals
+TP01544,1,Premium
+TP01500,2,At-Risk
+TP00643,2,At-Risk
+TP02076,1,Premium
+TP01682,2,At-Risk
+TP00238,0,Growing Regulars
+TP02144,1,Premium
+TP01691,0,Growing Regulars
+TP00047,3,Loyal Casuals
+TP00139,2,At-Risk
+TP01259,2,At-Risk
+TP02042,2,At-Risk
+TP00856,1,Premium
+TP02301,2,At-Risk
+TP00660,2,At-Risk
+TP00356,2,At-Risk
+TP01584,0,Growing Regulars
+TP01994,3,Loyal Casuals
+TP00942,0,Growing Regulars
+TP02388,1,Premium
+TP00076,2,At-Risk
+TP00011,2,At-Risk
+TP01852,3,Loyal Casuals
+TP01450,2,At-Risk
+TP02266,0,Growing Regulars
+TP00437,2,At-Risk
+TP00043,3,Loyal Casuals
+TP01110,2,At-Risk
+TP00476,2,At-Risk
+TP01403,2,At-Risk
+TP02005,2,At-Risk
+TP01726,0,Growing Regulars
+TP00630,2,At-Risk
+TP00788,3,Loyal Casuals
+TP01070,1,Premium
+TP01432,3,Loyal Casuals
+TP00417,3,Loyal Casuals
+TP00370,2,At-Risk
+TP01016,3,Loyal Casuals
+TP00506,2,At-Risk
+TP02368,3,Loyal Casuals
+TP00087,2,At-Risk
+TP00311,0,Growing Regulars
+TP01008,3,Loyal Casuals
+TP00006,0,Growing Regulars
+TP00885,0,Growing Regulars
+TP01433,2,At-Risk
+TP01263,3,Loyal Casuals
+TP01636,2,At-Risk
+TP01543,3,Loyal Casuals
+TP01594,0,Growing Regulars
+TP01535,1,Premium
+TP02013,1,Premium
+TP02328,0,Growing Regulars
+TP01499,0,Growing Regulars
+TP02017,0,Growing Regulars
+TP00773,2,At-Risk
+TP00706,2,At-Risk
+TP00322,1,Premium
+TP01172,0,Growing Regulars
+TP00533,0,Growing Regulars
+TP01524,3,Loyal Casuals
+TP00440,2,At-Risk
+TP01467,0,Growing Regulars
+TP02086,1,Premium
+TP00357,1,Premium
+TP00708,3,Loyal Casuals
+TP00458,2,At-Risk
+TP01903,2,At-Risk
+TP01299,0,Growing Regulars
+TP00282,1,Premium
+TP00907,0,Growing Regulars
+TP01775,0,Growing Regulars
+TP01665,0,Growing Regulars
+TP02254,0,Growing Regulars
+TP01078,0,Growing Regulars
+TP00583,0,Growing Regulars
+TP01317,1,Premium
+TP00738,2,At-Risk
+TP01184,0,Growing Regulars
+TP02276,2,At-Risk
+TP00965,0,Growing Regulars
+TP01674,2,At-Risk
+TP00528,2,At-Risk
+TP00391,0,Growing Regulars
+TP01672,3,Loyal Casuals
+TP00554,3,Loyal Casuals
+TP00997,2,At-Risk
+TP02325,1,Premium
+TP00118,1,Premium
+TP00577,0,Growing Regulars
+TP01441,2,At-Risk
+TP00611,0,Growing Regulars
+TP00388,3,Loyal Casuals
+TP00766,2,At-Risk
+TP01835,0,Growing Regulars
+TP01267,2,At-Risk
+TP02355,3,Loyal Casuals
+TP01844,0,Growing Regulars
+TP02098,1,Premium
+TP01827,2,At-Risk
+TP02349,1,Premium
+TP01559,3,Loyal Casuals
+TP01290,1,Premium
+TP00200,2,At-Risk
+TP01384,3,Loyal Casuals
+TP00021,2,At-Risk
+TP00875,3,Loyal Casuals
+TP00898,3,Loyal Casuals
+TP02209,2,At-Risk
+TP02292,2,At-Risk
+TP01381,2,At-Risk
+TP00678,2,At-Risk
+TP00241,2,At-Risk
+TP02252,2,At-Risk
+TP01395,3,Loyal Casuals
+TP00649,2,At-Risk
+TP01942,2,At-Risk
+TP00341,2,At-Risk
+TP01532,1,Premium
+TP00545,3,Loyal Casuals
+TP00235,3,Loyal Casuals
+TP00853,1,Premium
+TP00038,2,At-Risk
+TP00151,3,Loyal Casuals
+TP00435,3,Loyal Casuals
+TP00995,1,Premium
+TP01287,1,Premium
+TP01712,1,Premium
+TP01722,1,Premium
+TP01270,2,At-Risk
+TP00946,0,Growing Regulars
+TP02396,0,Growing Regulars
+TP00790,0,Growing Regulars
+TP01638,0,Growing Regulars
+TP01670,0,Growing Regulars
+TP00835,2,At-Risk
+TP00208,3,Loyal Casuals
+TP01878,3,Loyal Casuals
+TP01881,2,At-Risk
+TP01294,3,Loyal Casuals
+TP00191,0,Growing Regulars
+TP00862,3,Loyal Casuals
+TP01732,2,At-Risk
+TP01446,3,Loyal Casuals
+TP00227,3,Loyal Casuals
+TP02390,0,Growing Regulars
+TP01200,1,Premium
+TP00294,3,Loyal Casuals
+TP01841,2,At-Risk
+TP00111,1,Premium
+TP00948,3,Loyal Casuals
+TP01367,3,Loyal Casuals
+TP00769,2,At-Risk
+TP00865,0,Growing Regulars
+TP00679,2,At-Risk
+TP02010,0,Growing Regulars
+TP00042,2,At-Risk
+TP02181,1,Premium
+TP01484,3,Loyal Casuals
+TP01064,3,Loyal Casuals
+TP01310,2,At-Risk
+TP01361,1,Premium
+TP01459,3,Loyal Casuals
+TP00231,0,Growing Regulars
+TP00120,1,Premium
+TP01999,0,Growing Regulars
+TP02201,2,At-Risk
+TP01443,2,At-Risk
+TP01742,1,Premium
+TP00193,2,At-Risk
+TP00962,3,Loyal Casuals
+TP00280,3,Loyal Casuals
+TP01766,2,At-Risk
+TP00675,2,At-Risk
+TP00300,3,Loyal Casuals
+TP00460,2,At-Risk
+TP01271,1,Premium
+TP00888,2,At-Risk
+TP00194,0,Growing Regulars
+TP02397,0,Growing Regulars
+TP00485,1,Premium
+TP01513,1,Premium
+TP00804,1,Premium
+TP00529,0,Growing Regulars
+TP00306,0,Growing Regulars
+TP00834,2,At-Risk
+TP02246,2,At-Risk
+TP01191,0,Growing Regulars
+TP01921,1,Premium
+TP01773,1,Premium
+TP00055,2,At-Risk
+TP01326,0,Growing Regulars
+TP01193,2,At-Risk
+TP02180,0,Growing Regulars
+TP00465,1,Premium
+TP00927,2,At-Risk
+TP01022,2,At-Risk
+TP02394,1,Premium
+TP00813,3,Loyal Casuals
+TP01495,0,Growing Regulars
+TP01678,2,At-Risk
+TP01207,0,Growing Regulars
+TP02116,3,Loyal Casuals
+TP01060,2,At-Risk
+TP01774,3,Loyal Casuals
+TP01037,2,At-Risk
+TP00025,1,Premium
+TP01272,3,Loyal Casuals
+TP02146,2,At-Risk
+TP00917,1,Premium
+TP01641,2,At-Risk
+TP00013,0,Growing Regulars
+TP00897,1,Premium
+TP01905,1,Premium
+TP00097,2,At-Risk
+TP01166,3,Loyal Casuals
+TP01108,1,Premium
+TP00002,2,At-Risk
+TP01132,2,At-Risk
+TP00787,3,Loyal Casuals
+TP01539,0,Growing Regulars
+TP00004,3,Loyal Casuals
+TP00618,1,Premium
+TP02131,1,Premium
+TP00601,2,At-Risk
+TP00520,1,Premium
+TP02170,0,Growing Regulars
+TP00327,0,Growing Regulars
+TP01765,3,Loyal Casuals
+TP00640,1,Premium
+TP01596,0,Growing Regulars
+TP02387,2,At-Risk
+TP01009,2,At-Risk
+TP00249,1,Premium
+TP00140,2,At-Risk
+TP01118,0,Growing Regulars
+TP02021,3,Loyal Casuals
+TP01746,0,Growing Regulars
+TP01074,2,At-Risk
+TP01969,3,Loyal Casuals
+TP01735,2,At-Risk
+TP01183,3,Loyal Casuals
+TP00383,0,Growing Regulars
+TP01062,1,Premium
+TP00549,3,Loyal Casuals
+TP01029,0,Growing Regulars
+TP00461,2,At-Risk
+TP02040,2,At-Risk
+TP00904,2,At-Risk
+TP02165,1,Premium
+TP01996,3,Loyal Casuals
+TP01135,3,Loyal Casuals
+TP00664,2,At-Risk
+TP00475,3,Loyal Casuals
+TP02280,1,Premium
+TP01048,0,Growing Regulars
+TP01477,2,At-Risk
+TP00198,1,Premium
+TP02114,3,Loyal Casuals
+TP00483,2,At-Risk
+TP00080,3,Loyal Casuals
+TP01442,2,At-Risk
+TP00362,1,Premium
+TP01374,2,At-Risk
+TP01853,1,Premium
+TP01408,0,Growing Regulars
+TP00755,0,Growing Regulars
+TP00260,2,At-Risk
+TP01975,3,Loyal Casuals
+TP01141,3,Loyal Casuals
+TP01072,1,Premium
+TP00990,3,Loyal Casuals
+TP00017,0,Growing Regulars
+TP00728,0,Growing Regulars
+TP00450,2,At-Risk
+TP00164,2,At-Risk
+TP01099,1,Premium
+TP01607,2,At-Risk
+TP00676,2,At-Risk
+TP01666,1,Premium
+TP01811,1,Premium
+TP00718,2,At-Risk
+TP02303,2,At-Risk
+TP01509,3,Loyal Casuals
+TP01138,0,Growing Regulars
+TP00058,2,At-Risk
+TP00975,3,Loyal Casuals
+TP01667,0,Growing Regulars
+TP00564,3,Loyal Casuals
+TP01382,3,Loyal Casuals
+TP00783,2,At-Risk
+TP00622,3,Loyal Casuals
+TP00117,2,At-Risk
+TP02106,3,Loyal Casuals
+TP01676,2,At-Risk
+TP00296,3,Loyal Casuals
+TP02045,2,At-Risk
+TP00256,1,Premium
+TP02309,0,Growing Regulars
+TP01407,1,Premium
+TP01103,0,Growing Regulars
+TP01306,0,Growing Regulars
+TP02019,2,At-Risk
+TP01967,3,Loyal Casuals
+TP00861,0,Growing Regulars
+TP01963,2,At-Risk
+TP00144,3,Loyal Casuals
+TP00418,2,At-Risk
+TP01084,3,Loyal Casuals
+TP00099,1,Premium
+TP00157,0,Growing Regulars
+TP01333,0,Growing Regulars
+TP01042,0,Growing Regulars
+TP01451,3,Loyal Casuals
+TP01833,2,At-Risk
+TP01444,2,At-Risk
+TP00497,2,At-Risk
+TP01940,3,Loyal Casuals
+TP02206,0,Growing Regulars
+TP01356,1,Premium
+TP01626,2,At-Risk
+TP01482,0,Growing Regulars
+TP01284,2,At-Risk
+TP01113,1,Premium
+TP01068,2,At-Risk
+TP01426,0,Growing Regulars
+TP01288,2,At-Risk
+TP00673,1,Premium
+TP01479,2,At-Risk
+TP02200,1,Premium
+TP01937,0,Growing Regulars
+TP00627,0,Growing Regulars
+TP01229,3,Loyal Casuals
+TP00411,2,At-Risk
+TP01372,2,At-Risk
+TP00729,2,At-Risk
+TP01993,2,At-Risk
+TP01473,0,Growing Regulars
+TP01690,1,Premium
+TP02333,2,At-Risk
+TP00331,0,Growing Regulars
+TP00419,3,Loyal Casuals
+TP01620,2,At-Risk
+TP02159,3,Loyal Casuals
+TP01145,2,At-Risk
+TP02324,1,Premium
+TP00436,1,Premium
+TP01254,3,Loyal Casuals
+TP00129,3,Loyal Casuals
+TP01109,0,Growing Regulars
+TP00958,2,At-Risk
+TP01059,0,Growing Regulars
+TP02104,0,Growing Regulars
+TP01768,0,Growing Regulars
+TP00189,0,Growing Regulars
+TP00334,0,Growing Regulars
+TP01600,0,Growing Regulars
+TP01066,0,Growing Regulars
+TP00366,1,Premium
+TP01510,2,At-Risk
+TP01314,1,Premium
+TP01637,3,Loyal Casuals
+TP00245,2,At-Risk
+TP00534,2,At-Risk
+TP01034,3,Loyal Casuals
+TP00209,0,Growing Regulars
+TP01727,2,At-Risk
+TP00423,0,Growing Regulars
+TP02154,2,At-Risk
+TP02072,2,At-Risk
+TP01979,2,At-Risk
+TP01651,3,Loyal Casuals
+TP00251,1,Premium
+TP01779,2,At-Risk
+TP01192,2,At-Risk
+TP00874,3,Loyal Casuals
+TP01205,3,Loyal Casuals
+TP01475,1,Premium
+TP00427,1,Premium
+TP01197,0,Growing Regulars
+TP01741,2,At-Risk
+TP00098,2,At-Risk
+TP02245,3,Loyal Casuals
+TP00759,3,Loyal Casuals
+TP01438,0,Growing Regulars
+TP01150,2,At-Risk
+TP01024,1,Premium
+TP01028,2,At-Risk
+TP01836,3,Loyal Casuals
+TP00190,0,Growing Regulars
+TP01410,2,At-Risk
+TP01657,3,Loyal Casuals
+TP00602,1,Premium
+TP00651,0,Growing Regulars
+TP01092,3,Loyal Casuals
+TP01212,2,At-Risk
+TP00682,3,Loyal Casuals
+TP01227,3,Loyal Casuals
+TP01882,3,Loyal Casuals
+TP02323,2,At-Risk
+TP00758,0,Growing Regulars
+TP00893,1,Premium
+TP00822,0,Growing Regulars
+TP00008,1,Premium
+TP01793,3,Loyal Casuals
+TP00158,3,Loyal Casuals
+TP00938,2,At-Risk
+TP00293,3,Loyal Casuals
+TP01706,1,Premium
+TP00272,1,Premium
+TP02273,3,Loyal Casuals
+TP02241,1,Premium
+TP00375,2,At-Risk
+TP00693,2,At-Risk
+TP02371,1,Premium
+TP00170,0,Growing Regulars
+TP00484,3,Loyal Casuals
+TP00704,2,At-Risk
+TP02359,1,Premium
+TP00636,2,At-Risk
+TP01165,1,Premium
+TP00637,0,Growing Regulars
+TP00915,1,Premium
+TP00724,2,At-Risk
+TP00355,3,Loyal Casuals
+TP01453,0,Growing Regulars
+TP00445,1,Premium
+TP00447,2,At-Risk
+TP01360,2,At-Risk
+TP01613,3,Loyal Casuals
+TP00229,1,Premium
+TP01839,2,At-Risk
+TP00225,3,Loyal Casuals
+TP01044,1,Premium
+TP01687,2,At-Risk
+TP00558,1,Premium
+TP02057,0,Growing Regulars
+TP01855,3,Loyal Casuals
+TP00148,3,Loyal Casuals
+TP01368,2,At-Risk
+TP00206,2,At-Risk
+TP02121,0,Growing Regulars
+TP00795,3,Loyal Casuals
+TP02385,2,At-Risk
+TP01564,1,Premium
+TP00616,2,At-Risk
+TP01807,2,At-Risk
+TP02380,2,At-Risk
+TP00819,2,At-Risk
+TP00981,2,At-Risk
+TP00574,3,Loyal Casuals
+TP02046,2,At-Risk
+TP02330,2,At-Risk
+TP01865,1,Premium
+TP01439,1,Premium
+TP00940,0,Growing Regulars
+TP02395,1,Premium
+TP00548,0,Growing Regulars
+TP02306,1,Premium
+TP00283,1,Premium
+TP01000,2,At-Risk
+TP01149,3,Loyal Casuals
+TP00162,2,At-Risk
+TP02096,1,Premium
+TP00325,1,Premium
+TP01497,3,Loyal Casuals
+TP00802,0,Growing Regulars
+TP01215,3,Loyal Casuals
+TP00291,2,At-Risk
+TP00521,0,Growing Regulars
+TP00053,2,At-Risk
+TP01425,2,At-Risk
+TP00174,2,At-Risk
+TP01492,2,At-Risk
+TP00160,2,At-Risk
+TP01534,1,Premium
+TP02030,1,Premium
+TP01694,0,Growing Regulars
+TP01178,2,At-Risk
+TP00052,0,Growing Regulars
+TP01126,1,Premium
+TP01889,1,Premium
+TP01563,2,At-Risk
+TP01781,1,Premium
+TP01283,2,At-Risk
+TP02315,0,Growing Regulars
+TP01876,1,Premium
+TP00544,1,Premium
+TP02311,3,Loyal Casuals
+TP02134,1,Premium
+TP02064,1,Premium
+TP01262,0,Growing Regulars
+TP00827,3,Loyal Casuals
+TP01448,3,Loyal Casuals
+TP01278,3,Loyal Casuals
+TP01576,1,Premium
+TP02327,2,At-Risk
+TP00538,0,Growing Regulars
+TP02103,2,At-Risk
+TP01740,3,Loyal Casuals
+TP01738,3,Loyal Casuals
+TP01396,2,At-Risk
+TP01785,3,Loyal Casuals
+TP01648,1,Premium
+TP00734,3,Loyal Casuals
+TP01387,0,Growing Regulars
+TP02340,2,At-Risk
+TP01476,1,Premium
+TP00400,2,At-Risk
+TP01555,2,At-Risk
+TP01705,1,Premium
+TP02269,0,Growing Regulars
+TP02249,2,At-Risk
+TP01413,3,Loyal Casuals
+TP00365,2,At-Risk
+TP00220,1,Premium
+TP01312,1,Premium
+TP00950,2,At-Risk
+TP00001,0,Growing Regulars
+TP02031,2,At-Risk
+TP00803,2,At-Risk
+TP01411,2,At-Risk
+TP01842,3,Loyal Casuals
+TP00793,0,Growing Regulars
+TP01664,1,Premium
+TP01523,0,Growing Regulars
+TP02339,2,At-Risk
+TP00269,2,At-Risk
+TP01533,2,At-Risk
+TP02176,2,At-Risk
+TP00395,2,At-Risk
+TP02329,0,Growing Regulars
+TP02137,3,Loyal Casuals
+TP02130,3,Loyal Casuals
+TP00921,2,At-Risk
+TP00349,2,At-Risk
+TP02375,2,At-Risk
+TP00695,0,Growing Regulars
+TP00244,0,Growing Regulars
+TP01320,2,At-Risk
+TP01891,0,Growing Regulars
+TP02093,3,Loyal Casuals
+TP01280,0,Growing Regulars
+TP02053,1,Premium
+TP00416,3,Loyal Casuals
+TP00994,2,At-Risk
+TP02006,0,Growing Regulars
+TP00536,1,Premium
+TP01599,2,At-Risk
+TP01714,1,Premium
+TP01683,0,Growing Regulars
+TP01202,2,At-Risk
+TP02135,0,Growing Regulars
+TP00474,2,At-Risk
+TP01371,3,Loyal Casuals
+TP00046,1,Premium
+TP01341,1,Premium
+TP01051,0,Growing Regulars
+TP01799,3,Loyal Casuals
+TP00041,3,Loyal Casuals
+TP02277,2,At-Risk
+TP00420,1,Premium
+TP00884,3,Loyal Casuals
+TP01872,3,Loyal Casuals
+TP02179,1,Premium
+TP00567,0,Growing Regulars
+TP00914,3,Loyal Casuals
+TP02190,1,Premium
+TP01692,2,At-Risk
+TP00780,2,At-Risk
+TP01519,3,Loyal Casuals
+TP01365,0,Growing Regulars
+TP01908,2,At-Risk
+TP00896,3,Loyal Casuals
+TP02127,2,At-Risk
+TP01385,1,Premium
+TP01744,0,Growing Regulars
+TP01556,3,Loyal Casuals
+TP00932,2,At-Risk
+TP00385,0,Growing Regulars
+TP02305,0,Growing Regulars
+TP00036,3,Loyal Casuals
+TP01972,0,Growing Regulars
+TP00906,0,Growing Regulars
+TP00313,3,Loyal Casuals
+TP01470,1,Premium
+TP01647,2,At-Risk
+TP02376,2,At-Risk
+TP00808,0,Growing Regulars
+TP00003,1,Premium
+TP01777,0,Growing Regulars
+TP00976,0,Growing Regulars
+TP00384,0,Growing Regulars
+TP00454,1,Premium
+TP01136,2,At-Risk
+TP00552,1,Premium
+TP01907,1,Premium
+TP02195,1,Premium
+TP00974,3,Loyal Casuals
+TP01322,3,Loyal Casuals
+TP00983,2,At-Risk
+TP00887,2,At-Risk
+TP01255,0,Growing Regulars
+TP00406,2,At-Risk
+TP01398,0,Growing Regulars
+TP01625,2,At-Risk
+TP00641,0,Growing Regulars
+TP00855,1,Premium
+TP02219,1,Premium
+TP00195,2,At-Risk
+TP01043,3,Loyal Casuals
+TP01644,2,At-Risk
+TP00957,1,Premium
+TP01572,3,Loyal Casuals
+TP00547,1,Premium
+TP00347,0,Growing Regulars
+TP00843,2,At-Risk
+TP00217,3,Loyal Casuals
+TP02186,0,Growing Regulars
+TP01481,2,At-Risk
+TP00169,3,Loyal Casuals
+TP00719,1,Premium
+TP00130,2,At-Risk
+TP00743,0,Growing Regulars
+TP02158,1,Premium
+TP02107,2,At-Risk
+TP02125,3,Loyal Casuals
+TP00961,0,Growing Regulars
+TP02217,2,At-Risk
+TP00954,3,Loyal Casuals
+TP01987,3,Loyal Casuals
+TP01120,0,Growing Regulars
+TP02071,3,Loyal Casuals
+TP02278,0,Growing Regulars
+TP00730,0,Growing Regulars
+TP00703,3,Loyal Casuals
+TP00266,0,Growing Regulars
+TP01111,3,Loyal Casuals
+TP01128,3,Loyal Casuals
+TP01238,1,Premium
+TP00222,2,At-Risk
+TP00768,1,Premium
+TP02063,3,Loyal Casuals
+TP01770,1,Premium
+TP00288,3,Loyal Casuals
+TP00035,3,Loyal Casuals
+TP00886,0,Growing Regulars
+TP00030,2,At-Risk
+TP01734,2,At-Risk
+TP01055,1,Premium
+TP00202,1,Premium
+TP01480,2,At-Risk
+TP02168,2,At-Risk
+TP02353,3,Loyal Casuals
+TP01709,3,Loyal Casuals
+TP00034,2,At-Risk
+TP00234,3,Loyal Casuals
+TP01867,3,Loyal Casuals
+TP00530,3,Loyal Casuals
+TP01324,1,Premium
+TP00344,0,Growing Regulars
+TP01449,0,Growing Regulars
+TP01814,1,Premium
+TP00343,0,Growing Regulars
+TP00556,3,Loyal Casuals
+TP01612,3,Loyal Casuals
+TP00451,0,Growing Regulars
+TP00892,2,At-Risk
+TP01547,3,Loyal Casuals
+TP02222,2,At-Risk
+TP01573,2,At-Risk
+TP02224,3,Loyal Casuals
+TP00399,0,Growing Regulars
+TP02260,2,At-Risk
+TP01256,3,Loyal Casuals
+TP01591,2,At-Risk
+TP01420,2,At-Risk
+TP02175,3,Loyal Casuals
+TP00119,0,Growing Regulars
+TP01704,1,Premium
+TP00077,0,Growing Regulars
+TP00880,0,Growing Regulars
+TP00818,0,Growing Regulars
+TP02358,3,Loyal Casuals
+TP00980,3,Loyal Casuals
+TP01655,3,Loyal Casuals
+TP00442,3,Loyal Casuals
+TP00821,0,Growing Regulars
+TP00933,2,At-Risk
+TP00979,0,Growing Regulars
+TP00258,3,Loyal Casuals
+TP00900,2,At-Risk
+TP00665,2,At-Risk
+TP01226,2,At-Risk
+TP01822,0,Growing Regulars
+TP01393,3,Loyal Casuals
+TP02050,1,Premium
+TP00737,3,Loyal Casuals
+TP01031,3,Loyal Casuals
+TP00409,2,At-Risk
+TP01790,0,Growing Regulars
+TP02279,1,Premium
+TP01978,1,Premium
+TP00221,2,At-Risk
+TP01688,0,Growing Regulars
+TP00386,3,Loyal Casuals
+TP00303,2,At-Risk
+TP01468,3,Loyal Casuals
+TP01589,2,At-Risk
+TP00032,2,At-Risk
+TP00466,2,At-Risk
+TP00575,3,Loyal Casuals
+TP00376,0,Growing Regulars
+TP02077,1,Premium
+TP01319,3,Loyal Casuals
+TP00765,3,Loyal Casuals
+TP00784,2,At-Risk
+TP01012,1,Premium
+TP02268,2,At-Risk
+TP00268,0,Growing Regulars
+TP00838,0,Growing Regulars
+TP00949,3,Loyal Casuals
+TP01582,1,Premium
+TP01336,3,Loyal Casuals
+TP02139,3,Loyal Casuals
+TP02379,2,At-Risk
+TP02082,3,Loyal Casuals
+TP01186,2,At-Risk
+TP00116,0,Growing Regulars
+TP00342,0,Growing Regulars
+TP00324,3,Loyal Casuals
+TP01605,3,Loyal Casuals
+TP00422,0,Growing Regulars
+TP01858,2,At-Risk
+TP02092,2,At-Risk
+TP00114,3,Loyal Casuals
+TP01792,1,Premium
+TP01821,0,Growing Regulars
+TP00404,3,Loyal Casuals
+TP01030,1,Premium
+TP01913,1,Premium
+TP02163,0,Growing Regulars
+TP01825,0,Growing Regulars
+TP01243,2,At-Risk
+TP01345,3,Loyal Casuals
+TP01057,1,Premium
+TP02228,1,Premium
+TP01801,0,Growing Regulars
+TP00806,2,At-Risk
+TP01196,1,Premium
+TP01561,2,At-Risk
+TP00840,0,Growing Regulars
+TP01437,2,At-Risk
+TP02210,2,At-Risk
+TP01457,0,Growing Regulars
+TP01236,3,Loyal Casuals
+TP02293,3,Loyal Casuals
+TP01046,2,At-Risk
+TP00358,0,Growing Regulars
+TP01071,0,Growing Regulars
+TP01915,2,At-Risk
+TP00080,3,Loyal Casuals
+TP01152,2,At-Risk
+TP01125,3,Loyal Casuals
+TP02049,3,Loyal Casuals
+TP00419,3,Loyal Casuals
+TP00671,3,Loyal Casuals
+TP00775,1,Premium
+TP01399,1,Premium
+TP02178,0,Growing Regulars
+TP00543,1,Premium
+TP00970,3,Loyal Casuals
+TP01213,0,Growing Regulars
+TP00847,2,At-Risk
+TP00109,0,Growing Regulars
+TP01816,0,Growing Regulars
+TP00561,3,Loyal Casuals
+TP00240,3,Loyal Casuals
+TP00333,1,Premium
+TP00926,0,Growing Regulars
+TP00563,1,Premium
+TP01662,2,At-Risk
+TP01017,2,At-Risk
+TP01121,2,At-Risk
+TP00065,3,Loyal Casuals
+TP00500,2,At-Risk
+TP00392,2,At-Risk
+TP00326,2,At-Risk
+TP02078,3,Loyal Casuals
+TP02281,1,Premium
+TP00541,3,Loyal Casuals
+TP01478,0,Growing Regulars
+TP02257,2,At-Risk
+TP02233,0,Growing Regulars
+TP01926,2,At-Risk
+TP00146,2,At-Risk
+TP00061,2,At-Risk
+TP02105,0,Growing Regulars
+TP00491,2,At-Risk
+TP01925,2,At-Risk
+TP02065,0,Growing Regulars
+TP01401,1,Premium
+TP00209,0,Growing Regulars
+TP02284,3,Loyal Casuals
+TP02157,1,Premium
+TP00230,0,Growing Regulars
+TP00468,2,At-Risk
+TP01247,0,Growing Regulars
+TP01739,3,Loyal Casuals
+TP01245,3,Loyal Casuals
+TP01747,3,Loyal Casuals
+TP02164,0,Growing Regulars
+TP02034,2,At-Risk
+TP00519,0,Growing Regulars
+TP01169,3,Loyal Casuals
+TP01896,1,Premium
+TP01552,1,Premium
+TP00271,1,Premium
+TP01892,2,At-Risk
+TP00352,1,Premium
+TP00741,0,Growing Regulars
+TP02341,0,Growing Regulars
+TP01073,1,Premium
+TP01038,3,Loyal Casuals
+TP00985,3,Loyal Casuals
+TP00141,3,Loyal Casuals
+TP00864,2,At-Risk
+TP00670,3,Loyal Casuals
+TP00689,3,Loyal Casuals
+TP01813,2,At-Risk
+TP01935,3,Loyal Casuals
+TP00668,2,At-Risk
+TP01352,0,Growing Regulars
+TP00463,1,Premium
+TP00628,1,Premium
+TP00248,0,Growing Regulars
+TP00571,0,Growing Regulars
+TP01640,0,Growing Regulars
+TP00298,3,Loyal Casuals
+TP00700,3,Loyal Casuals
+TP02085,0,Growing Regulars
+TP00555,0,Growing Regulars
+TP01609,0,Growing Regulars
+TP00546,3,Loyal Casuals
+TP02365,2,At-Risk
+TP00010,3,Loyal Casuals
+TP00078,2,At-Risk
+TP00108,2,At-Risk
+TP00432,1,Premium
+TP00044,1,Premium
+TP01502,0,Growing Regulars
+TP00895,2,At-Risk
+TP00281,0,Growing Regulars
+TP00687,2,At-Risk
+TP01252,2,At-Risk
+TP01986,3,Loyal Casuals
+TP01702,1,Premium
+TP01916,0,Growing Regulars
+TP00145,2,At-Risk
+TP01645,2,At-Risk
+TP02126,0,Growing Regulars
+TP01159,3,Loyal Casuals
+TP01093,3,Loyal Casuals
+TP02184,2,At-Risk
+TP01715,1,Premium
+TP00863,1,Premium
+TP01861,2,At-Risk
+TP00505,2,At-Risk
+TP01930,0,Growing Regulars
+TP02265,3,Loyal Casuals
+TP00603,2,At-Risk
+TP01745,1,Premium
+TP00016,1,Premium
+TP01828,2,At-Risk
+TP01686,2,At-Risk
+TP01863,0,Growing Regulars
+TP00551,2,At-Risk
+TP00094,0,Growing Regulars
+TP02307,1,Premium
+TP01806,2,At-Risk
+TP00284,2,At-Risk
+TP02354,2,At-Risk
+TP01162,1,Premium
+TP00196,2,At-Risk
+TP02140,0,Growing Regulars
+TP00749,3,Loyal Casuals
+TP01831,0,Growing Regulars
+TP01376,0,Growing Regulars
+TP02166,2,At-Risk
+TP00262,1,Premium
+TP00650,1,Premium
+TP00591,2,At-Risk
+TP01749,1,Premium
+TP02316,2,At-Risk
+TP00321,0,Growing Regulars
+TP01375,0,Growing Regulars
+TP01966,2,At-Risk
+TP00633,2,At-Risk
+TP01888,2,At-Risk
+TP00319,2,At-Risk
+TP00844,0,Growing Regulars
+TP00380,3,Loyal Casuals
+TP01386,3,Loyal Casuals
+TP02047,0,Growing Regulars
+TP01959,0,Growing Regulars
+TP00154,0,Growing Regulars
+TP00088,0,Growing Regulars
+TP01308,2,At-Risk
+TP00928,2,At-Risk
+TP01307,0,Growing Regulars
+TP00457,2,At-Risk
+TP00489,2,At-Risk
+TP00604,2,At-Risk
+TP01718,0,Growing Regulars
+TP00498,0,Growing Regulars
+TP02051,3,Loyal Casuals
+TP00482,1,Premium
+TP01424,3,Loyal Casuals
+TP02020,0,Growing Regulars
+TP00082,0,Growing Regulars
+TP01933,3,Loyal Casuals
+TP00246,0,Growing Regulars
+TP00503,3,Loyal Casuals
+TP01346,2,At-Risk
+TP01927,0,Growing Regulars
+TP00115,1,Premium
+TP01506,2,At-Risk
+TP00760,1,Premium
+TP01466,2,At-Risk
+TP00513,2,At-Risk
+TP00049,1,Premium
+TP02221,0,Growing Regulars
+TP01716,3,Loyal Casuals
+TP01494,1,Premium
+TP00988,0,Growing Regulars
+TP00609,2,At-Risk
+TP00930,2,At-Risk
+TP01094,0,Growing Regulars
+TP00512,3,Loyal Casuals
+TP00891,3,Loyal Casuals
+TP01874,3,Loyal Casuals
+TP01210,2,At-Risk
+TP00330,2,At-Risk
+TP00871,2,At-Risk
+TP00127,2,At-Risk
+TP02187,0,Growing Regulars
+TP01123,2,At-Risk
+TP01623,0,Growing Regulars
+TP01789,0,Growing Regulars
+TP02243,2,At-Risk
+TP00799,1,Premium
+TP01349,0,Growing Regulars
+TP00817,2,At-Risk
+TP02044,0,Growing Regulars
+TP00173,1,Premium
+TP02400,2,At-Risk
+TP01901,3,Loyal Casuals
+TP00079,3,Loyal Casuals
+TP00697,1,Premium
+TP01797,0,Growing Regulars
+TP01101,0,Growing Regulars
+TP00849,3,Loyal Casuals
+TP00968,1,Premium
+TP01181,2,At-Risk
+TP01311,2,At-Risk
+TP01752,2,At-Risk
+TP01018,1,Premium
+TP00472,3,Loyal Casuals
+TP01228,2,At-Risk
+TP01455,0,Growing Regulars
+TP01764,0,Growing Regulars
+TP00449,0,Growing Regulars
+TP00398,2,At-Risk
+TP01562,0,Growing Regulars
+TP00138,1,Premium
+TP00408,3,Loyal Casuals
+TP01344,3,Loyal Casuals
+TP01124,2,At-Risk
+TP01315,3,Loyal Casuals
+TP02389,3,Loyal Casuals
+TP01948,2,At-Risk
+TP00607,0,Growing Regulars
+TP00026,3,Loyal Casuals
+TP00823,0,Growing Regulars
+TP00125,1,Premium
+TP01693,0,Growing Regulars
+TP01769,0,Growing Regulars
+TP02361,3,Loyal Casuals
+TP02320,3,Loyal Casuals
+TP01208,1,Premium
+TP02073,0,Growing Regulars
+TP00812,2,At-Risk
+TP01296,3,Loyal Casuals
+TP02312,1,Premium
+TP02372,3,Loyal Casuals
+TP02070,2,At-Risk
+TP01427,2,At-Risk
+TP00669,1,Premium
+TP01067,2,At-Risk
+TP00161,3,Loyal Casuals
+TP01783,1,Premium
+TP00559,3,Loyal Casuals
+TP00774,2,At-Risk
+TP00181,2,At-Risk
+TP01653,3,Loyal Casuals
+TP00663,2,At-Risk
+TP02087,2,At-Risk
+TP02150,3,Loyal Casuals
+TP00480,2,At-Risk
+TP01225,2,At-Risk
+TP02373,0,Growing Regulars
+TP01546,2,At-Risk
+TP00923,1,Premium
+TP00070,2,At-Risk
+TP01730,0,Growing Regulars
+TP00721,0,Growing Regulars
+TP01161,0,Growing Regulars
+TP02211,3,Loyal Casuals
+TP00429,1,Premium
+TP00873,1,Premium
+TP01343,0,Growing Regulars
+TP00868,1,Premium
+TP01652,0,Growing Regulars
+TP01359,2,At-Risk
+TP00478,2,At-Risk
+TP01522,2,At-Risk
+TP00841,2,At-Risk
+TP01832,2,At-Risk
+TP01329,0,Growing Regulars
+TP00573,3,Loyal Casuals
+TP00171,1,Premium
+TP01025,3,Loyal Casuals
+TP01180,0,Growing Regulars
+TP01269,1,Premium
+TP02291,1,Premium
+TP00421,2,At-Risk
+TP00590,0,Growing Regulars
+TP02294,0,Growing Regulars
+TP01617,2,At-Risk
+TP01711,0,Growing Regulars
+TP01076,2,At-Risk
+TP01472,2,At-Risk
+TP01578,2,At-Risk
+TP02263,1,Premium
+TP01780,2,At-Risk
+TP00302,3,Loyal Casuals
+TP01351,3,Loyal Casuals
+TP01505,3,Loyal Casuals
+TP02147,2,At-Risk
+TP01340,0,Growing Regulars
+TP01440,3,Loyal Casuals
+TP01409,2,At-Risk
+TP02335,2,At-Risk
+TP01354,0,Growing Regulars
+TP02090,0,Growing Regulars
+TP00972,3,Loyal Casuals
+TP01593,1,Premium
+TP00320,0,Growing Regulars
+TP00412,2,At-Risk
+TP00434,1,Premium
+TP00250,0,Growing Regulars
+TP00539,2,At-Risk
+TP02244,0,Growing Regulars
+TP00680,2,At-Risk
+TP01133,3,Loyal Casuals
+TP01618,0,Growing Regulars
+TP00273,3,Loyal Casuals
+TP01731,0,Growing Regulars
+TP00615,3,Loyal Casuals
+TP00083,3,Loyal Casuals
+TP00135,2,At-Risk
+TP01819,0,Growing Regulars
+TP01960,3,Loyal Casuals
+TP00771,3,Loyal Casuals
+TP01778,3,Loyal Casuals
+TP00757,2,At-Risk
+TP02377,2,At-Risk
+TP00237,1,Premium
+TP00992,1,Premium
+TP02109,3,Loyal Casuals
+TP00350,1,Premium
+TP01219,2,At-Risk
+TP00374,1,Premium
+TP00394,1,Premium
+TP00870,0,Growing Regulars
+TP02102,2,At-Risk
+TP02343,1,Premium
+TP00937,3,Loyal Casuals
+TP01669,1,Premium
+TP00966,2,At-Risk
+TP01249,1,Premium
+TP02018,3,Loyal Casuals
+TP01989,1,Premium
+TP01804,1,Premium
+TP02138,2,At-Risk
+TP01045,0,Growing Regulars
+TP00631,3,Loyal Casuals
+TP01116,2,At-Risk
+TP01542,1,Premium
+TP02048,0,Growing Regulars
+TP00018,2,At-Risk
+TP01754,1,Premium
+TP00517,2,At-Risk
+TP00081,3,Loyal Casuals
+TP01318,3,Loyal Casuals
+TP00329,1,Premium
+TP02363,2,At-Risk
+TP01514,3,Loyal Casuals
+TP01920,0,Growing Regulars
+TP00431,2,At-Risk
+TP01511,0,Growing Regulars
+TP02118,3,Loyal Casuals
+TP00239,3,Loyal Casuals
+TP00876,1,Premium
+TP00095,2,At-Risk
+TP01014,3,Loyal Casuals
+TP00307,2,At-Risk
+TP00797,1,Premium
+TP01094,0,Growing Regulars
+TP00527,2,At-Risk
+TP00056,2,At-Risk
+TP01268,2,At-Risk
+TP01906,2,At-Risk
+TP00905,0,Growing Regulars
+TP00487,2,At-Risk
+TP01083,2,At-Risk
+TP00252,2,At-Risk
+TP02152,2,At-Risk
+TP02142,3,Loyal Casuals
+TP02356,1,Premium
+TP01761,0,Growing Regulars
+TP02079,3,Loyal Casuals
+TP01910,0,Growing Regulars
+TP00261,3,Loyal Casuals
+TP00715,0,Growing Regulars
+TP01273,0,Growing Regulars
+TP00247,1,Premium
+TP00867,2,At-Risk
+TP00894,3,Loyal Casuals
+TP00562,3,Loyal Casuals
+TP01230,0,Growing Regulars
+TP01748,3,Loyal Casuals
+TP00301,2,At-Risk
+TP01829,3,Loyal Casuals
+TP02025,0,Growing Regulars
+TP02299,0,Growing Regulars
+TP00403,3,Loyal Casuals
+TP01143,0,Growing Regulars
+TP01936,2,At-Risk
+TP00103,0,Growing Regulars
+TP00223,0,Growing Regulars
+TP01970,1,Premium
+TP02295,0,Growing Regulars
+TP02089,2,At-Risk
+TP00439,1,Premium
+TP01698,3,Loyal Casuals
+TP01277,2,At-Risk
+TP00924,1,Premium
+TP00401,0,Growing Regulars
+TP01929,1,Premium
+TP02393,3,Loyal Casuals
+TP01981,2,At-Risk
+TP01713,3,Loyal Casuals
+TP01501,2,At-Risk
+TP00351,2,At-Risk
+TP01086,3,Loyal Casuals
+TP02351,1,Premium
+TP00243,0,Growing Regulars
+TP01586,3,Loyal Casuals
+TP00722,3,Loyal Casuals
+TP00778,1,Premium
+TP01504,2,At-Risk
+TP01264,0,Growing Regulars
+TP00753,0,Growing Regulars
+TP00339,2,At-Risk
+TP01574,3,Loyal Casuals
+TP00182,2,At-Risk
+TP02088,3,Loyal Casuals
+TP00064,2,At-Risk
+TP00285,0,Growing Regulars
+TP01464,2,At-Risk
+TP00920,3,Loyal Casuals
+TP00999,0,Growing Regulars
+TP00188,3,Loyal Casuals
+TP00922,3,Loyal Casuals
+TP01339,2,At-Risk
+TP00811,1,Premium
+TP00377,2,At-Risk
+TP02149,2,At-Risk
+TP00318,1,Premium
+TP01190,2,At-Risk
+TP01976,3,Loyal Casuals
+TP00072,1,Premium
+TP00033,3,Loyal Casuals
+TP00621,1,Premium
+TP00037,0,Growing Regulars
+TP01518,1,Premium
+TP01771,2,At-Risk
+TP01579,2,At-Risk
+TP00504,2,At-Risk
+TP01418,1,Premium
+TP01503,1,Premium
+TP01803,2,At-Risk
+TP00378,0,Growing Regulars
+TP01373,3,Loyal Casuals
+TP02036,2,At-Risk
+TP01404,2,At-Risk
+TP00857,2,At-Risk
+TP01112,2,At-Risk
+TP02117,0,Growing Regulars
+TP00739,0,Growing Regulars
+TP01791,0,Growing Regulars
+TP01809,2,At-Risk
+TP01047,0,Growing Regulars
+TP01743,3,Loyal Casuals
+TP02007,0,Growing Regulars
+TP02068,3,Loyal Casuals
+TP02113,3,Loyal Casuals
+TP00956,0,Growing Regulars
+TP00960,2,At-Risk
+TP01416,1,Premium
+TP02124,0,Growing Regulars
+TP01900,2,At-Risk
+TP01898,1,Premium
+TP01604,2,At-Risk
+TP00278,3,Loyal Casuals
+TP01581,2,At-Risk
+TP00228,3,Loyal Casuals
+TP00020,2,At-Risk
+TP00304,0,Growing Regulars
+TP01846,0,Growing Regulars
+TP01286,2,At-Risk
+TP01934,2,At-Risk
+TP01838,0,Growing Regulars
+TP00996,0,Growing Regulars
+TP01952,0,Growing Regulars
+TP02288,2,At-Risk
+TP00717,0,Growing Regulars
+TP01751,0,Growing Regulars
+TP00005,2,At-Risk
+TP00084,1,Premium
+TP02167,1,Premium
+TP02223,0,Growing Regulars
+TP02177,0,Growing Regulars
+TP00518,0,Growing Regulars
+TP00172,2,At-Risk
+TP00184,1,Premium
+TP01873,1,Premium
+TP00698,3,Loyal Casuals
+TP00226,2,At-Risk
+TP00762,2,At-Risk
+TP00279,3,Loyal Casuals
+TP01575,3,Loyal Casuals
+TP02119,0,Growing Regulars
+TP01414,0,Growing Regulars
+TP01171,2,At-Risk
+TP01222,0,Growing Regulars
+TP01465,2,At-Risk
+TP01890,3,Loyal Casuals
+TP00132,3,Loyal Casuals
+TP00531,3,Loyal Casuals
+TP01818,0,Growing Regulars
+TP00277,3,Loyal Casuals
+TP00211,3,Loyal Casuals
+TP01250,2,At-Risk
+TP02066,1,Premium
+TP01096,2,At-Risk
+TP00952,3,Loyal Casuals
+TP00919,0,Growing Regulars
+TP01795,3,Loyal Casuals
+TP02334,0,Growing Regulars
+TP00346,0,Growing Regulars
+TP00348,3,Loyal Casuals
+TP00597,1,Premium
+TP02274,2,At-Risk
+TP01938,0,Growing Regulars
+TP01526,0,Growing Regulars
+TP00316,2,At-Risk
+TP00522,2,At-Risk
+TP00944,2,At-Risk
+TP00102,3,Loyal Casuals
+TP01776,3,Loyal Casuals
+TP01004,3,Loyal Casuals
+TP01868,1,Premium
+TP02302,3,Loyal Casuals
+TP01632,2,At-Risk
+TP01391,3,Loyal Casuals
+TP01298,3,Loyal Casuals
+TP01947,0,Growing Regulars
+TP00397,2,At-Risk
+TP02374,0,Growing Regulars
+TP01400,0,Growing Regulars
+TP02123,3,Loyal Casuals
+TP01097,0,Growing Regulars
+TP01817,2,At-Risk
+TP02009,2,At-Risk
+TP01538,1,Premium
+TP01685,2,At-Risk
+TP00807,1,Premium
+TP00488,0,Growing Regulars
+TP00984,0,Growing Regulars
+TP01232,2,At-Risk
+TP00511,1,Premium
+TP00785,3,Loyal Casuals
+TP00297,1,Premium
+TP01548,1,Premium
+TP00910,0,Growing Regulars
+TP02023,2,At-Risk
+TP02120,0,Growing Regulars
+TP01458,0,Growing Regulars
+TP00877,2,At-Risk
+TP01597,0,Growing Regulars
+TP02336,0,Growing Regulars
+TP00426,2,At-Risk
+TP00493,0,Growing Regulars
+TP00265,2,At-Risk
+TP00093,2,At-Risk
+TP02027,1,Premium
+TP00594,2,At-Risk
+TP00456,3,Loyal Casuals
+TP01856,3,Loyal Casuals
+TP01117,3,Loyal Casuals
+TP02058,2,At-Risk
+TP00654,3,Loyal Casuals
+TP01417,2,At-Risk
+TP01323,2,At-Risk
+TP02344,0,Growing Regulars
+TP02110,2,At-Risk
+TP00881,0,Growing Regulars
+TP01983,1,Premium
+TP01493,0,Growing Regulars
+TP01516,1,Premium
+TP00606,3,Loyal Casuals
+TP01176,2,At-Risk
+TP01282,3,Loyal Casuals
+TP00951,2,At-Risk
+TP01054,0,Growing Regulars
+TP00424,2,At-Risk
+TP02145,0,Growing Regulars
+TP00179,2,At-Risk
+TP00091,2,At-Risk
+TP01394,2,At-Risk
+TP00516,3,Loyal Casuals
+TP00024,3,Loyal Casuals
+TP01130,2,At-Risk
+TP02369,1,Premium
+TP01998,1,Premium
+TP02214,3,Loyal Casuals
+TP02259,3,Loyal Casuals
+TP02383,1,Premium
+TP00459,0,Growing Regulars
+TP00270,3,Loyal Casuals
+TP02231,2,At-Risk
+TP02060,0,Growing Regulars
+TP01182,2,At-Risk
+TP02069,2,At-Risk
+TP02197,1,Premium
+TP01274,3,Loyal Casuals
+TP01085,0,Growing Regulars
+TP00105,2,At-Risk
+TP00713,1,Premium
+TP01810,3,Loyal Casuals
+TP01223,1,Premium
+TP02128,1,Premium
+TP01378,2,At-Risk
+TP02015,1,Premium
+TP00415,1,Premium
+TP00382,3,Loyal Casuals
+TP00809,0,Growing Regulars
+TP00931,2,At-Risk
+TP01415,3,Loyal Casuals
+TP00276,0,Growing Regulars
+TP01240,2,At-Risk
+TP01357,2,At-Risk
+TP01565,1,Premium
+TP01902,0,Growing Regulars
+TP00816,1,Premium
+TP01095,3,Loyal Casuals
+TP01588,1,Premium
+TP00396,0,Growing Regulars
+TP01525,3,Loyal Casuals
+TP01131,3,Loyal Casuals
+TP01104,3,Loyal Casuals
+TP01945,0,Growing Regulars
+TP00658,1,Premium
+TP01642,3,Loyal Casuals
+TP00761,2,At-Risk
+TP02240,2,At-Risk
+TP01281,3,Loyal Casuals
+TP01820,2,At-Risk
+TP02012,2,At-Risk
+TP00336,1,Premium
+TP01649,3,Loyal Casuals
+TP00150,1,Premium
+TP00092,0,Growing Regulars
+TP01005,0,Growing Regulars
+TP02227,1,Premium
+TP01763,2,At-Risk
+TP01258,0,Growing Regulars
+TP01174,1,Premium
+TP02310,1,Premium
+TP00315,2,At-Risk
+TP01879,2,At-Risk
+TP00725,2,At-Risk
+TP00579,0,Growing Regulars
+TP00752,0,Growing Regulars
+TP01423,3,Loyal Casuals
+TP02271,0,Growing Regulars
+TP02194,1,Premium
+TP01471,0,Growing Regulars
+TP01364,0,Growing Regulars
+TP01507,3,Loyal Casuals
+TP00869,3,Loyal Casuals
+TP01053,0,Growing Regulars
+TP00507,0,Growing Regulars
+TP00267,2,At-Risk
+TP00901,2,At-Risk
+TP00973,0,Growing Regulars
+TP02392,2,At-Risk
+TP01058,0,Growing Regulars
+TP00535,2,At-Risk
+TP00815,0,Growing Regulars
+TP00727,3,Loyal Casuals
+TP00699,0,Growing Regulars
+TP00532,2,At-Risk
+TP00509,3,Loyal Casuals
+TP01883,2,At-Risk
+TP01198,1,Premium
+TP01995,0,Growing Regulars
+TP02234,1,Premium
+TP00368,0,Growing Regulars
+TP00113,1,Premium
+TP02242,3,Loyal Casuals
+TP01971,1,Premium
+TP01826,3,Loyal Casuals
+TP02001,2,At-Risk
+TP02229,3,Loyal Casuals
+TP00735,3,Loyal Casuals
+TP02203,1,Premium
+TP02261,1,Premium
+TP02317,1,Premium
+TP00218,0,Growing Regulars
+TP00763,0,Growing Regulars
+TP00779,2,At-Risk
+TP00363,3,Loyal Casuals
+TP01646,1,Premium
+TP02026,2,At-Risk
+TP02032,1,Premium
+TP02141,2,At-Risk
+TP00845,0,Growing Regulars
+TP01723,1,Premium
+TP01557,3,Loyal Casuals
+TP00441,3,Loyal Casuals
+TP01603,0,Growing Regulars
+TP01701,1,Premium
+TP00464,2,At-Risk
+TP01081,0,Growing Regulars
+TP01729,3,Loyal Casuals
+TP02011,2,At-Risk
+TP00936,1,Premium
+TP02204,2,At-Risk
+TP01177,2,At-Risk
+TP01654,3,Loyal Casuals
+TP00023,2,At-Risk
+TP01201,2,At-Risk
+TP01611,1,Premium
+TP01885,2,At-Risk
+TP02151,1,Premium
+TP01328,3,Loyal Casuals
+TP01422,1,Premium
+TP01675,1,Premium
+TP01697,2,At-Risk
+TP01379,2,At-Risk
+TP02129,1,Premium
+TP02156,2,At-Risk
+TP02320,3,Loyal Casuals
+TP00317,3,Loyal Casuals
+TP00777,3,Loyal Casuals
+TP00152,1,Premium
+TP01700,0,Growing Regulars
+TP01148,0,Growing Regulars
+TP00204,3,Loyal Casuals
+TP02055,0,Growing Regulars
+TP01429,3,Loyal Casuals
+TP00514,0,Growing Regulars
+TP00510,1,Premium
+TP01663,2,At-Risk
+TP01421,2,At-Risk
+TP01023,2,At-Risk
+TP01980,0,Growing Regulars
+TP00255,3,Loyal Casuals
+TP00207,1,Premium
+TP01570,0,Growing Regulars
+TP01090,0,Growing Regulars
+TP00657,1,Premium
+TP01069,2,At-Risk
+TP00294,3,Loyal Casuals
+TP01397,0,Growing Regulars
+TP00199,2,At-Risk
+TP00801,1,Premium
+TP01628,0,Growing Regulars
+TP01545,0,Growing Regulars
+TP00754,3,Loyal Casuals
+TP01474,3,Loyal Casuals
+TP01904,1,Premium
+TP01301,0,Growing Regulars
+TP02153,2,At-Risk
+TP00911,2,At-Risk
+TP02378,2,At-Risk
+TP01483,3,Loyal Casuals
+TP00042,2,At-Risk
+TP01167,3,Loyal Casuals
+TP00909,1,Premium
+TP00945,1,Premium
+TP01056,0,Growing Regulars
+TP00613,2,At-Risk
+TP00879,2,At-Risk
+TP01950,0,Growing Regulars
+TP01209,1,Premium
+TP00624,3,Loyal Casuals
+TP00254,1,Premium
+TP00185,0,Growing Regulars
+TP01337,2,At-Risk
+TP00471,3,Loyal Casuals
+TP01297,2,At-Risk
+TP00902,2,At-Risk
+TP00310,3,Loyal Casuals
+TP01489,2,At-Risk
+TP02297,3,Loyal Casuals
+TP00750,2,At-Risk
+TP00832,2,At-Risk
+TP00155,0,Growing Regulars
+TP01824,1,Premium
+TP01568,2,At-Risk
+TP01463,2,At-Risk
+TP01027,0,Growing Regulars
+TP01984,3,Loyal Casuals
+TP01220,0,Growing Regulars
+TP01082,3,Loyal Casuals
+TP00455,2,At-Risk
+TP00953,1,Premium
+TP01985,0,Growing Regulars
+TP01276,2,At-Risk
+TP01941,0,Growing Regulars
+TP02248,1,Premium
+TP00560,2,At-Risk
+TP00947,0,Growing Regulars
+TP00428,0,Growing Regulars
+TP00666,2,At-Risk
+TP00107,3,Loyal Casuals
+TP01585,2,At-Risk
+TP01036,3,Loyal Casuals
+TP02258,0,Growing Regulars
+TP01634,2,At-Risk
+TP01233,2,At-Risk
+TP01650,3,Loyal Casuals
+TP00490,2,At-Risk
+TP01964,3,Loyal Casuals
+TP00781,2,At-Risk
+TP01661,0,Growing Regulars
+TP00413,0,Growing Regulars
+TP01946,2,At-Risk
+TP02255,2,At-Risk
+TP00908,1,Premium
+TP00634,3,Loyal Casuals
+TP00617,3,Loyal Casuals
+TP00477,0,Growing Regulars
+TP01869,0,Growing Regulars
+TP01794,2,At-Risk
+TP01958,2,At-Risk
+TP01295,0,Growing Regulars
+TP00655,2,At-Risk
+TP00796,1,Premium
+TP02338,3,Loyal Casuals
+TP01571,2,At-Risk
+TP01802,2,At-Risk
+TP02205,0,Growing Regulars
+TP01606,1,Premium
+TP01834,3,Loyal Casuals
+TP00446,2,At-Risk
+TP01139,3,Loyal Casuals
+TP01456,1,Premium
+TP01862,2,At-Risk
+TP01140,0,Growing Regulars
+TP00800,2,At-Risk
+TP02112,0,Growing Regulars
+TP00620,3,Loyal Casuals
+TP01614,2,At-Risk
+TP01919,2,At-Risk
+TP00019,3,Loyal Casuals
+TP00645,2,At-Risk
+TP01962,2,At-Risk
+TP01358,0,Growing Regulars
+TP00177,2,At-Risk
+TP01434,2,At-Risk
+TP01214,2,At-Risk
+TP01621,3,Loyal Casuals
+TP00136,2,At-Risk
+TP00710,0,Growing Regulars
+TP00192,0,Growing Regulars
+TP02216,1,Premium
+TP01146,1,Premium
+TP02226,2,At-Risk
+TP01932,0,Growing Regulars
+TP00473,2,At-Risk
+TP00782,0,Growing Regulars
+TP01684,0,Growing Regulars
+TP01158,2,At-Risk
+TP00550,1,Premium
+TP01772,3,Loyal Casuals
+TP02091,1,Premium
+TP01366,2,At-Risk
+TP00963,0,Growing Regulars
+TP00625,0,Growing Regulars
+TP00059,1,Premium
+TP01430,1,Premium
+TP01717,3,Loyal Casuals
+TP01487,2,At-Risk
+TP00126,1,Premium
+TP00850,0,Growing Regulars
+TP01630,0,Growing Regulars
+TP00216,0,Growing Regulars
+TP01260,2,At-Risk
+TP00253,3,Loyal Casuals
+TP00175,2,At-Risk
+TP00381,0,Growing Regulars
+TP01151,2,At-Risk
+TP01331,0,Growing Regulars
+TP00565,2,At-Risk
+TP01431,2,At-Risk
+TP02399,0,Growing Regulars
+TP00054,2,At-Risk
+TP00290,2,At-Risk
+TP01235,2,At-Risk
+TP00470,1,Premium
+TP00101,0,Growing Regulars
+TP01020,1,Premium
+TP00913,2,At-Risk
+TP00407,2,At-Risk
+TP00732,3,Loyal Casuals
+TP02386,1,Premium
+TP01242,0,Growing Regulars
+TP01195,2,At-Risk
+TP01362,0,Growing Regulars
+TP01798,1,Premium
+TP00104,0,Growing Regulars
+TP01265,2,At-Risk
+TP01154,0,Growing Regulars
+TP00653,2,At-Risk
+TP01560,0,Growing Regulars
+TP02111,0,Growing Regulars
+TP01517,3,Loyal Casuals
+TP01348,0,Growing Regulars
+TP00599,2,At-Risk
+TP00786,3,Loyal Casuals
+TP02235,0,Growing Regulars
+TP01402,3,Loyal Casuals
+TP00694,2,At-Risk
+TP01246,1,Premium
+TP01041,0,Growing Regulars
+TP00205,2,At-Risk
+TP01380,3,Loyal Casuals
+TP01168,0,Growing Regulars
+TP00912,1,Premium
+TP01758,1,Premium
+TP00040,3,Loyal Casuals
+TP00048,0,Growing Regulars
+TP00274,1,Premium
+TP00147,3,Loyal Casuals
+TP00367,2,At-Risk
+TP00866,2,At-Risk
+TP00051,3,Loyal Casuals
+TP01583,2,At-Risk
+TP02296,2,At-Risk
+TP00572,2,At-Risk
+TP00214,1,Premium
+TP00236,0,Growing Regulars
+TP01221,3,Loyal Casuals
+TP01601,2,At-Risk
+TP00110,1,Premium
+TP00060,0,Growing Regulars
+TP01321,1,Premium
+TP02337,2,At-Risk
+TP00593,2,At-Risk
+TP00481,1,Premium
+TP00851,2,At-Risk
+TP02318,1,Premium
+TP01147,0,Growing Regulars
+TP01490,2,At-Risk
+TP01253,1,Premium
+TP00515,3,Loyal Casuals
+TP00872,1,Premium
+TP02024,1,Premium
+TP02188,0,Growing Regulars
+TP01830,2,At-Risk
+TP00733,2,At-Risk
+TP02384,0,Growing Regulars
+TP00433,2,At-Risk
+TP01577,2,At-Risk
+TP00354,3,Loyal Casuals
+TP01461,2,At-Risk
+TP01864,1,Premium
+TP01026,1,Premium
+TP01757,0,Growing Regulars
+TP00309,2,At-Risk
+TP01142,3,Loyal Casuals
+TP00292,0,Growing Regulars
+TP01894,0,Growing Regulars
+TP00569,2,At-Risk
+TP00074,1,Premium
+TP02198,0,Growing Regulars
+TP00212,3,Loyal Casuals
+TP02080,1,Premium
+TP02185,2,At-Risk
+TP01098,3,Loyal Casuals
+TP00767,0,Growing Regulars
+TP01616,0,Growing Regulars
+TP00986,2,At-Risk
+TP00540,2,At-Risk
+TP01689,0,Growing Regulars
+TP00295,2,At-Risk
+TP00692,2,At-Risk
+TP00789,1,Premium
+TP00361,0,Growing Regulars
+TP00991,2,At-Risk
+TP01217,2,At-Risk
+TP00890,0,Growing Regulars
+TP00829,2,At-Risk
+TP01335,3,Loyal Casuals
+TP01805,3,Loyal Casuals
+TP00820,3,Loyal Casuals
+TP00723,3,Loyal Casuals
+TP02272,3,Loyal Casuals
+TP00705,3,Loyal Casuals
+TP02136,2,At-Risk
+TP00883,1,Premium
+TP00828,2,At-Risk
+TP00086,2,At-Risk
+TP00345,1,Premium
+TP00364,1,Premium
+TP02108,0,Growing Regulars
+TP00444,3,Loyal Casuals
+TP00492,1,Premium
+TP01521,3,Loyal Casuals
+TP01660,0,Growing Regulars
+TP00069,0,Growing Regulars
+TP00149,2,At-Risk
+TP00772,0,Growing Regulars
+TP02174,0,Growing Regulars
+TP00469,2,At-Risk
+TP01406,2,At-Risk
+TP02366,3,Loyal Casuals
+TP01182,2,At-Risk
+TP01508,1,Premium
+TP00792,2,At-Risk
+TP02238,1,Premium
+TP00479,3,Loyal Casuals
+TP02256,2,At-Risk
+TP02250,0,Growing Regulars
+TP00596,2,At-Risk
+TP01554,3,Loyal Casuals
+TP02232,1,Premium
+TP00027,3,Loyal Casuals
+TP00525,3,Loyal Casuals
+TP00639,1,Premium
+TP01939,2,At-Risk
+TP00050,3,Loyal Casuals
+TP00967,3,Loyal Casuals
+TP01681,0,Growing Regulars
+TP00232,3,Loyal Casuals
+TP00608,1,Premium
+TP00443,2,At-Risk
+TP02352,0,Growing Regulars
+TP02347,0,Growing Regulars
+TP01291,2,At-Risk
+TP01363,3,Loyal Casuals
+TP01007,3,Loyal Casuals
+TP01309,1,Premium
+TP00371,2,At-Risk
+TP01887,3,Loyal Casuals
+TP01338,1,Premium
+TP01188,2,At-Risk
+TP01342,2,At-Risk
+TP00830,2,At-Risk
+TP01928,2,At-Risk
+TP01954,2,At-Risk
+TP01106,2,At-Risk
+TP00448,3,Loyal Casuals
+TP01788,1,Premium
+TP00770,1,Premium
+TP00712,2,At-Risk
+TP00215,3,Loyal Casuals
+TP01330,0,Growing Regulars
+TP01231,0,Growing Regulars
+TP01436,2,At-Risk
+TP00062,2,At-Risk
+TP00662,1,Premium
+TP02370,2,At-Risk
+TP00672,1,Premium
+TP00495,3,Loyal Casuals
+TP00096,3,Loyal Casuals
+TP01194,2,At-Risk
+TP01204,0,Growing Regulars
+TP00825,0,Growing Regulars
+TP01598,2,At-Risk
+TP00635,2,At-Risk
+TP00794,2,At-Risk
+TP01658,0,Growing Regulars
+TP00858,2,At-Risk
+TP01239,0,Growing Regulars
+TP02094,3,Loyal Casuals
+TP01460,2,At-Risk
+TP00584,1,Premium
+TP00748,1,Premium
+TP02215,2,At-Risk
+TP00860,1,Premium
+TP02038,0,Growing Regulars
+TP00373,3,Loyal Casuals
+TP01454,2,At-Risk
+TP00123,0,Growing Regulars
+TP01592,0,Growing Regulars
+TP02331,1,Premium
+TP02115,2,At-Risk
+TP02008,3,Loyal Casuals
+TP02132,0,Growing Regulars
+TP01551,3,Loyal Casuals
+TP00899,2,At-Risk
+TP00156,3,Loyal Casuals
+TP01289,2,At-Risk
+TP01849,0,Growing Regulars
+TP01549,2,At-Risk
+TP00263,2,At-Risk
+TP01965,1,Premium
+TP01541,1,Premium
+TP00578,2,At-Risk
+TP00587,0,Growing Regulars
+TP01721,1,Premium
+TP02083,3,Loyal Casuals
+TP00112,0,Growing Regulars
+TP00684,2,At-Risk
+TP01189,0,Growing Regulars
+TP00614,0,Growing Regulars
+TP01491,3,Loyal Casuals
+TP01010,3,Loyal Casuals
+TP02172,2,At-Risk
+TP00978,0,Growing Regulars
+TP00387,1,Premium
+TP00167,2,At-Risk
+TP00286,0,Growing Regulars
+TP00971,0,Growing Regulars
+TP01840,2,At-Risk
+TP01160,3,Loyal Casuals
+TP00982,1,Premium
+TP00685,3,Loyal Casuals
+TP01629,2,At-Risk
+TP00414,2,At-Risk
+TP00085,1,Premium
+TP00935,0,Growing Regulars
+TP01163,0,Growing Regulars
+TP00045,2,At-Risk
+TP02043,2,At-Risk
+TP00686,2,At-Risk
+TP02014,3,Loyal Casuals
+TP01622,3,Loyal Casuals
+TP00764,3,Loyal Casuals
+TP00402,3,Loyal Casuals
+TP01877,3,Loyal Casuals
+TP01671,1,Premium
+TP02207,2,At-Risk
+TP01279,2,At-Risk
+TP01313,0,Growing Regulars
+TP02182,2,At-Risk
+TP01737,2,At-Risk
+TP00063,1,Premium
+TP01725,0,Growing Regulars
+TP00462,1,Premium
+TP00089,1,Premium
+TP02313,3,Loyal Casuals
+TP01944,2,At-Risk
+TP01884,3,Loyal Casuals
+TP01784,1,Premium
+TP00390,2,At-Risk
+TP01633,3,Loyal Casuals
+TP02169,0,Growing Regulars
+TP00987,3,Loyal Casuals
+TP00187,2,At-Risk
+TP02362,3,Loyal Casuals
+TP00681,3,Loyal Casuals
+TP01089,3,Loyal Casuals
+TP00714,2,At-Risk
+TP01157,3,Loyal Casuals
+TP02345,2,At-Risk
+TP00178,3,Loyal Casuals
+TP02101,2,At-Risk
+TP01668,3,Loyal Casuals
+TP01608,1,Premium
+TP00085,1,Premium
+TP02056,1,Premium
+TP01870,0,Growing Regulars
+TP00337,2,At-Risk
+TP01241,1,Premium
+TP01719,0,Growing Regulars
+TP00219,1,Premium
+TP00142,3,Loyal Casuals
+TP01079,0,Growing Regulars
+TP01997,3,Loyal Casuals
+TP00776,3,Loyal Casuals
+TP02161,0,Growing Regulars
+TP00580,0,Growing Regulars
+TP01733,0,Growing Regulars
+TP01753,1,Premium
+TP01536,3,Loyal Casuals
+TP00523,0,Growing Regulars
+TP00224,2,At-Risk
+TP02099,2,At-Risk
+TP00308,0,Growing Regulars
+TP01435,0,Growing Regulars
+TP01302,1,Premium
+TP00314,2,At-Risk
+TP00701,2,At-Risk
+TP01285,0,Growing Regulars
+TP00824,3,Loyal Casuals
+TP02326,0,Growing Regulars
+TP01156,2,At-Risk
+TP01580,3,Loyal Casuals
+TP01615,1,Premium
+TP02346,1,Premium
+TP01013,3,Loyal Casuals
+TP01050,0,Growing Regulars
+TP00359,1,Premium
+TP00610,2,At-Risk
+TP01040,2,At-Risk
+TP02270,3,Loyal Casuals
+TP01991,0,Growing Regulars
+TP00644,2,At-Risk
+TP00121,2,At-Risk
+TP02067,3,Loyal Casuals
+TP01021,0,Growing Regulars
+TP02189,0,Growing Regulars
+TP01303,2,At-Risk
+TP01087,2,At-Risk
+TP00582,2,At-Risk
+TP01977,2,At-Risk
+TP00323,1,Premium
+TP01452,1,Premium
+TP00328,1,Premium
+TP01049,3,Loyal Casuals
+TP00197,1,Premium
+TP00839,3,Loyal Casuals
+TP02100,1,Premium
+TP00537,1,Premium
+TP02237,2,At-Risk
+TP01673,1,Premium
+TP00159,2,At-Risk
+TP01035,2,At-Risk
+TP01428,1,Premium
+TP00746,0,Growing Regulars
+TP00889,2,At-Risk
+TP01610,2,At-Risk
+TP01886,3,Loyal Casuals
+TP01787,1,Premium
+TP01558,2,At-Risk
+TP02247,3,Loyal Casuals
+TP01796,1,Premium
+TP01895,1,Premium
+TP01134,2,At-Risk
+TP00009,2,At-Risk
+TP00854,2,At-Risk
+TP00776,3,Loyal Casuals
+TP00259,0,Growing Regulars
+TP00264,2,At-Risk
+TP01203,1,Premium
+TP01982,3,Loyal Casuals
+TP02074,3,Loyal Casuals
+TP01486,2,At-Risk
+TP02041,1,Premium
+TP01815,2,At-Risk
+TP01800,3,Loyal Casuals
+TP01817,2,At-Risk
+TP02236,2,At-Risk
+TP01107,0,Growing Regulars
+TP00852,1,Premium
+TP00964,2,At-Risk
+TP00711,2,At-Risk
+TP00201,2,At-Risk
+TP00959,1,Premium
+TP00057,2,At-Risk
+TP00677,0,Growing Regulars
+TP00353,2,At-Risk
+TP01968,1,Premium
+TP00576,1,Premium
+TP00707,2,At-Risk
+TP02199,0,Growing Regulars
+TP01871,1,Premium
+TP02029,2,At-Risk
+TP02192,0,Growing Regulars
+TP00203,0,Growing Regulars
+TP01392,0,Growing Regulars
+TP02208,1,Premium
+TP01893,2,At-Risk
+TP00566,3,Loyal Casuals
+TP02122,1,Premium
+TP00312,0,Growing Regulars
+TP00028,0,Growing Regulars
+TP00168,1,Premium
