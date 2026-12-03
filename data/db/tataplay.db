@@ -1,0 +1,20 @@
+import os
+import sqlite3
+import pandas as pd
+
+# 1. Ensure the data/db directory exists
+os.makedirs(r"data\db", exist_ok=True)
+db_path = r"data\db\tataplay.db"
+
+conn = sqlite3.connect(db_path)
+
+# 2. Load CSVs into SQLite tables (update CSV paths if they are in a different subfolder)
+pd.read_csv(r"data\subscribers.csv").to_sql("subscribers", conn, if_exists="replace", index=False)
+pd.read_csv(r"data\recharges.csv").to_sql("recharges", conn, if_exists="replace", index=False)
+
+# Optional: load tickets if tickets.csv exists
+if os.path.exists(r"data\tickets.csv"):
+    pd.read_csv(r"data\tickets.csv").to_sql("tickets", conn, if_exists="replace", index=False)
+
+conn.close()
+print(f"Successfully created {db_path}")

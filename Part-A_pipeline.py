@@ -165,7 +165,7 @@ def store_and_query(sub_clean: pd.DataFrame, rec_clean: pd.DataFrame, plans_df: 
     print("TASK 5: STORE IN SQLITE & RUN SQL QUERIES")
     print("=" * 70)
 
-    db_path = "data\\db\\tataplay.db"
+    db_path = r"data\db\tataplay.db"
     if os.path.exists(db_path):
         os.remove(db_path)
 
@@ -174,7 +174,7 @@ def store_and_query(sub_clean: pd.DataFrame, rec_clean: pd.DataFrame, plans_df: 
         rec_clean.to_sql("recharges", conn, if_exists="replace", index=False)
         plans_df.to_sql("plans", conn, if_exists="replace", index=False)
 
-        with open("data\sql\queries.sql", "r", encoding="utf-8") as f:
+        with open(r"data\sql\queries.sql", "r", encoding="utf-8") as f:
             raw_sql = f.read()
 
         queries = [q.strip() for q in raw_sql.split(";") if q.strip()]
@@ -229,9 +229,9 @@ def store_and_query(sub_clean: pd.DataFrame, rec_clean: pd.DataFrame, plans_df: 
 
 
 def main() -> None:
-    sub_raw = pd.read_csv("data\raw\subscribers.csv")
-    rec_raw = pd.read_csv("data\raw\recharges.csv")
-    plans_raw = pd.read_csv("data\raw\plans.csv")
+    sub_raw = pd.read_csv(r"data\raw\subscribers.csv")
+    rec_raw = pd.read_csv(r"data\raw\recharges.csv")
+    plans_raw = pd.read_csv(r"data\raw\plans.csv")
 
     audit_raw_tables(sub_raw, rec_raw)
 
