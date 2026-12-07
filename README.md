@@ -1,8 +1,8 @@
-## Part A — Data Foundation: Audit, Clean, Store, Query
+Part A — Data Foundation: Audit, Clean, Store, Query
 
-### 1. Cleaning Rules & Change Counts
+1. Cleaning Rules & Change Counts
 
-#### `subscribers.csv` (`data\raw\subscribers.csv`)
+**`subscribers.csv` (`data\raw\subscribers.csv`)**
 1. **Exact deduplication:** Dropped **15** exact duplicate rows (`2,415` $\rightarrow$ `2,400` rows).
 2. **City standardisation:** Trimmed whitespace, ignored case, and mapped variant spellings (`Bangalore` $\rightarrow$ `Bengaluru`, `Bombay` $\rightarrow$ `Mumbai`, `Madras` $\rightarrow$ `Chennai`, `Calcutta` $\rightarrow$ `Kolkata`, `New Delhi` $\rightarrow$ `Delhi`, `Hyd` $\rightarrow$ `Hyderabad`) into **7** canonical cities.
    * Final distribution: **Mumbai (524)**, **Delhi (436)**, **Chennai (391)**, **Bengaluru (386)**, **Hyderabad (262)**, **Pune (245)**, **Kolkata (156)**.
@@ -12,7 +12,7 @@
 5. **No missing-value imputation in Part A:** **104** missing `age` values (`99` originally blank + `6` invalid minus `1` duplicate) and **114** missing `payment_mode` values (`116` originally blank minus `2` duplicates) were intentionally left as `NaN`. Imputation is deferred to the Part B modeling pipeline *after* the train/test split so that test-set statistics cannot leak into training features.
    * Churned subscribers: **514** (**21.42%**).
 
-#### `recharges.csv` (`data\raw\recharges.csv`)
+***`recharges.csv` (`data\raw\recharges.csv`)**
 1. **Exact deduplication:** Dropped **60** exact duplicate rows (`13,055` $\rightarrow$ `12,995` rows).
 2. **Referential integrity (orphan removal):** Removed **10** rows whose `subscriber_id` does not exist in `subscribers.csv` (`12,995` $\rightarrow$ `12,985` rows).
 3. **`status` standardisation:** Trimmed whitespace and converted `status` to lowercase.
@@ -21,14 +21,14 @@
    * Total successful recharge amount: **INR 6,457,573**.
 5. **Date parsing:** Parsed `recharge_date` into standard ISO calendar dates (`YYYY-MM-DD`) across all `12,985` rows.
 
-#### `plans.csv` (`data\raw\plans.csv`)
+***`plans.csv` (`data\raw\plans.csv`)**
 * Copied unchanged from `data\plans.csv`.
 
 ---
 
-### 2. SQL Query Results (`data\sql\queries.sql` on `data\db\tataplay.db`)
+2. SQL Query Results (`data\sql\queries.sql` on `data\db\tataplay.db`)
 
-#### Q1 — Revenue by Plan (Successful Recharges Only)
+***Q1 — Revenue by Plan (Successful Recharges Only)**
 
 | `plan_name` | Total Revenue (`SUM`) | Avg Recharge (`AVG`) | Distinct Subscribers |
 | :--- | ---: | ---: | ---: |
@@ -41,11 +41,11 @@
 
 *Confirmed via `pandas` `groupby("plan_name")` on `Premium`: `SUM = 1,471,199`, `AVG = 860.35`, `COUNT(DISTINCT subscriber_id) = 339`.*
 
-#### Q2 — Subscribers Who Never Successfully Recharged
+***Q2 — Subscribers Who Never Successfully Recharged**
 * **Result:** **76** subscribers have zero successful recharges, of whom **68** have `tenure_months = 0`.
 * **Why an `INNER JOIN` would hide them:** An `INNER JOIN` between `subscribers` and successful `recharges` only returns rows where a matching `subscriber_id` exists in both tables. Because these 76 subscribers have no matching successful recharge rows, an `INNER JOIN` would silently drop them from the output instead of preserving them with `NULL` recharge columns.
 
-#### Q3 — Ranking Within a City (Successful Recharges Only)
+***Q3 — Ranking Within a City (Successful Recharges Only)**
 * **Subscribers with `RANK() = 1` per city:**
   * **Bengaluru:** 10 | **Chennai:** 10 | **Delhi:** 5 | **Hyderabad:** 5 | **Kolkata:** 2 | **Mumbai:** 6 | **Pune:** 4 *(while `ROW_NUMBER() = 1` is always **1** per city)*.
 * **Kolkata first four rows:**
@@ -58,14 +58,15 @@
   | `TP01355` | Kolkata | 6,582 | 3 | 2 | 4 |
 * **Which function to use for "the top spender per city":** Use `RANK()` (or `DENSE_RANK()`, which behaves identically for rank 1) filtered to `= 1`, because when multiple subscribers tie for the highest spend in a city (such as `TP00074` and `TP00917` in Kolkata), `ROW_NUMBER()` arbitrarily drops tied co-leaders by assigning only one row `1`, whereas `DENSE_RANK()` only differs from `RANK()` on subsequent ranks after a tie.
 
-#### Q4 — Running Total for Subscriber `TP00010`
+***Q4 — Running Total for Subscriber `TP00010`**
 * **Result:** **5** successful recharge rows, with the cumulative `running_total` ending at **2,490**.
 
 
 **Part B**
 
-Tasks:
-Task-1
+***Tasks:**
+
+**Task-1**
 
 Frame the problem:
 1. What decision does the prediction drive?	
@@ -82,9 +83,9 @@ False Positive (Needless offer to a stayer): INR 300 in unnecessary incentive sp
 
 • Class Balance: 514 churners out of 2,400 subscribers (21.42%), with 1,886 non-churners (78.58%). Because the target is moderately imbalanced, raw accuracy is misleading and evaluation must focus on churn-class F1, recall, and asymmetric business cost.
 
-Task-2
+**Task-2**
 
-2. Feature Engineering, Data Splitting, and Leakage Audit
+Feature Engineering, Data Splitting, and Leakage Audit
 
 
 (a) Recharge Feature Aggregation (as of 2026-03-31)
@@ -116,9 +117,9 @@ Without Leaked Columns (Clean)	~0.821	~0.514
 
 • Why the leaky model cannot be shipped: Both closure_request_logged and next_cycle_recharge_inr capture outcomes from the April billing/cancellation cycle that do not exist on March 31 when predictions must be made. Deploying a model reliant on future data would fail immediately in live production because those fields are unavailable at inference time.
 
-Task 3
+**Task 3**
 
-3. Leak-Free Preprocessing (ColumnTransformer)
+Leak-Free Preprocessing (ColumnTransformer)
 
 • Fitted strictly on the 1,440 training rows and embedded as the first step ("prep") in every downstream Pipeline:
 	• Numeric pipeline: SimpleImputer(strategy="median") → StandardScaler()
@@ -130,9 +131,9 @@ Task 3
 	• Missing values post-transform: 0 (assert not np.isnan(...).any() passed).
 • Why the means differ: The StandardScaler was fitted solely on the 1,440 training rows rather than all 2,400 rows so that validation and test distributions cannot leak into training statistics.
 
-Task 4
+**Task 4**
 
-4. Baselines, Model Comparison, and Overfitting Analysis
+Baselines, Model Comparison, and Overfitting Analysis
 
 
 Validation Performance Summary
@@ -157,9 +158,9 @@ max_depth	Train Accuracy	Val Churn F1	max_depth	Train Accuracy	Val Churn F1
 
 • Overfitting Interpretation: As max_depth grows from 1 to 10, training accuracy climbs steadily from 0.815 to 0.957 while validation F1 peaks at depth 6 (0.545) before declining to 0.442 at depth 10—demonstrating high-variance overfitting. Because a decision tree uses greedy recursive partitioning, deeper splits chase isolated edge cases and noise in the training set once genuine signal is exhausted, hurting generalization on unseen subscribers.
 
-Task 5
+**Task 5**
 
-5. Hyperparameter Tuning (5-Fold StratifiedKFold, scoring="f1")
+ Hyperparameter Tuning (5-Fold StratifiedKFold, scoring="f1")
 
 • Grid Search Scope:
 	• Logistic Regression: C \(\in \{0.01, 0.1, 1, 10, 100\}\) (5 combinations × 5 folds = 25 fits).
@@ -171,9 +172,9 @@ Random Forest	n_estimators=100, max_depth=8, max_features=5	0.434	0.060
 
 • Fold Consistency: Logistic Regression is substantially more consistent across folds (std = 0.035 vs. Random Forest's 0.060). Lower cross-validation variance matters in deployment because it indicates the model's decision boundary is stable across different subscriber samples, reducing the risk of unexpected cost swings in production.
 
-Task 6
+**Task 6**
 
-6. Cost-Based Threshold Selection & One-Time Test Evaluation
+Cost-Based Threshold Selection & One-Time Test Evaluation
 
 
 Step 1: Validation Cost Optimization (Cost = 1,200 × FN + 300 × FP)
@@ -194,9 +195,9 @@ Tuned Logistic Regression	0.20	275	102	17	86	0.457	0.835	0.591	51,000	41.3%
 • Model Selection Decision (Selected: Tuned Random Forest at threshold = 0.30):
 	• Following strict evaluation discipline, Tuned Random Forest is selected because it achieved the lowest cost on the validation set (INR 51,900 vs. INR 56,400 for Logistic Regression). While Logistic Regression offers slightly simpler linear log-odds weights, Random Forest captures non-linear interactions between customer support calls, recharge recency, and tenure, delivering strong test performance (Recall = 0.718, F1 = 0.609, and Test Cost = INR 54,600, well below the 60% no-action ceiling of INR 74,160). Moreover, Random Forest's ranked feature importances give the retention desk clear, intuitive talking points for outreach calls.
 
-Task 7
+**Task 7**
 
-7. Explainability, Persistence, and Test Scoring Export
+Explainability, Persistence, and Test Scoring Export
 
 
 (a) Feature Drivers & Business Interpretation
@@ -214,10 +215,10 @@ Task 7
 
 (b) Persistence & Artifacts Generated
 
-• Saved Model Pipeline: outputs/churn_model.joblib (verified via joblib.load to reproduce identical predict_proba scores to floating-point precision).
-• Scored Test Set for Part C: outputs/test_scores.csv (contains subscriber_id, actual churned, predicted churn_prob, binary alert predicted_churn, and threshold_used).
+• Saved Model Pipeline: outputs\churn_model.joblib (verified via joblib.load to reproduce identical predict_proba scores to floating-point precision).
+• Scored Test Set for Part C: outputs\test_scores.csv (contains subscriber_id, actual churned, predicted churn_prob, binary alert predicted_churn, and threshold_used).
 
-Part C
+**Part C**
 
 * **Task 1 (Why K=8 has lower inertia, why K=2 has the highest silhouette, and why neither alone picks K):**
   Inertia measures total within-cluster squared distance to centroids, so adding more clusters strictly shrinks distances (reaching zero when K = N), meaning K=8 will always have lower inertia than K=2. Meanwhile, K=2 achieves the highest silhouette score (`0.420`) simply because splitting the data into two broad halves creates the widest separation, even though those two groups lump distinct customer behaviors together. Neither metric alone picks K because inertia always rewards overfitting with more clusters while silhouette favors overly coarse splits—requiring us to balance the elbow bend around K=4, silhouette stability (`0.340`), and actionable marketing personas.
@@ -230,9 +231,9 @@ Part C
 * **Task 4 (README sentence):**
   > *Note: The `outputs\retention_priority.csv` list is constructed from held-out test-set subscribers whose actual churn outcomes are already observed, so it serves to illustrate the revenue-at-risk prioritization methodology rather than a forward-looking live evaluation.*
 
-  Part D
+***Part D**
 
-  ## Part D — Support Copilot: Prompts, Validation, Retrieval, Retention Briefs
+**Support Copilot: Prompts, Validation, Retrieval, Retention Briefs**
 
 ### 1. Reliable Chat API Client (`llm_client.py`)
 * **Live Mode Switch:** By default (`LLM_MODE` unset or `"mock"`), `call_llm` routes requests to `mock_llm.post(mock_llm.URL, ...)`. Setting `LLM_MODE=live` switches `call_llm` to `requests.post` against `LLM_API_URL` using `LLM_API_KEY` from environment variables—no API keys are ever hardcoded in source files.
@@ -242,7 +243,6 @@ Part C
   * **(c) Statelessness & conversation memory:** Sending `"What is my name?"` alone returns `"I do not know your name."`; including the prior user turn `"My name is Asha."` and an assistant reply in `messages` returns `"Your name is Asha."`.
   * **(d) Exponential backoff on HTTP 429:** Running **30** sequential calls triggers **3** rate-limited (`429`) responses; retrying with `0.05 * 2**n` seconds recovers all 3 automatically across **33** total `post` calls.
 
----
 
 ### 2. Prompt Design & Few-Shot Ticket Classification (`outputs\ticket_classification.csv`)
 
@@ -255,7 +255,7 @@ Part C
 * **Analysis of the 4 remaining few-shot errors:** All four misclassified tickets mention **two distinct intents** in the same message (e.g., billing dispute alongside a cancellation threat, or signal loss alongside a plan change request). To fix this, we can add explicit priority tie-breaking rules to the system prompt (e.g., *"If cancellation is mentioned alongside any other issue, always classify as `cancellation`"*) and include multi-intent boundary examples in the few-shot block.
 * **When Chain-of-Thought (CoT) prompting is worth the token cost:** CoT prompting is valuable for multi-step reasoning tasks—such as calculating pro-rated refund amounts or resolving complex policy exceptions—where intermediate deduction prevents logic errors. It is unnecessary here because single-label intent classification is a fast pattern-recognition task where outputting extra reasoning tokens increases latency and API cost without improving accuracy over well-calibrated few-shot examples.
 
----
+
 
 ### 3. Pydantic Structured Extraction & Self-Correction (`outputs\ticket_extractions.jsonl`)
 * **Pydantic Type Coercion & Validation Demos:**
@@ -269,7 +269,7 @@ Part C
   * **Field distribution across 146 valid records:** **31** have `wants_refund = true`; **75** have `subscriber_id = null`.
   * **Production handling of `manual_review` tickets:** Tickets exhausting retries are written to a human-agent triage queue with their raw text and validation error logs attached so agents can inspect corrupted inputs without blocking automated batch processing.
 
----
+
 
 ### 4. Retrieval-Augmented Policy Assistant (`outputs\rag_eval.csv`)
 * **Embedding Model Used:** `SentenceTransformerEmbeddingFunction(model_name="all-MiniLM-L6-v2")` with ChromaDB cosine space (`hnsw:space = "cosine"`).
@@ -285,7 +285,7 @@ Part C
 * **Chunk Size Sensitivity (`size=200, overlap=30`):**
   * Produces **25 chunks**; expected facts appear in the top-3 chunks for **11 / 12** questions (vs. `12 / 12` at `400/60`), and only **8 / 12** grounded answers contain the expected fact. Smaller 200-character windows split single policy rules across chunk boundaries, separating condition clauses from their corresponding action/refund numbers so the LLM sees incomplete fragments.
 
----
+
 
 ### 5. Retention Copilot (`copilot.py` & `outputs\retention_briefs.jsonl`)
 * **Validation & Consistency Summary:** All **15 / 15** priority subscribers produced valid Pydantic `RetentionBrief` JSON outputs passing `subscriber_id`, `risk_band`, and `policy_source` (`retention_offers_policy.txt`) consistency checks.
@@ -301,7 +301,7 @@ Part C
 | **High** (`prob >= 0.40`) | `failed_recharges_6m < 3` AND `tenure_months < 12` | Free add-on pack for 2 months |
 | **Medium / Low** (`prob < 0.40`) | Any tenure or failed recharge count | No retention offer applies |
 
----
+
 
 ### 6. Limitations and Next Steps
 1. **Synthetic Dataset:** All subscriber records, recharge logs, and support tickets are synthetically generated and may underrepresent messy real-world edge cases such as seasonal viewing spikes or regional billing outages.
